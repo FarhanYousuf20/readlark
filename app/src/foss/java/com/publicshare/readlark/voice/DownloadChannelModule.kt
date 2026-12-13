@@ -14,7 +14,7 @@ import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 
-/** `foss` (GitHub, F-Droid): DownloadManager from the manifest's mirrors, in order (ARCHITECTURE §14). */
+/** `foss` (GitHub): DownloadManager from the manifest's mirrors, in order (ARCHITECTURE §14). */
 @Module
 @InstallIn(SingletonComponent::class)
 object DownloadChannelModule {

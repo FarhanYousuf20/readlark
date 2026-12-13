@@ -23,12 +23,11 @@ Assumptions: 351 MB voice pack; 15% of monthly active devices download it in a g
 | Voice pack downloads, play flavor (Play Asset Delivery) | $0 | $0 | $0 | Google Play |
 | CI (GitHub Actions, public repo) | $0 | $0 | $0 | Free for public repositories \[A\] |
 | Device tests in a cloud lab (Firebase Test Lab free quota) | $0 | $0 | $0 | Daily free quota on the no-cost plan \[A\] |
-| F-Droid builds and hosting | $0 | $0 | $0 | F-Droid |
 | Privacy policy and website (GitHub Pages) | $0 | $0 | $0 | GitHub |
 | Servers, databases, analytics | none | none | none | Not used |
 | **Total** | **$0** | **$0** | **$0** |  |
 
-At 100k MAU the 5.3 TB a month of foss downloads is the one figure that could hit a fair-use limit. Two things keep it low in practice: most users at that scale come through Play (Play Asset Delivery carries them), and the foss mirrors are only for GitHub and F-Droid installs.
+At 100k MAU the 5.3 TB a month of foss downloads is the one figure that could hit a fair-use limit. Two things keep it low in practice: most users at that scale come through Play (Play Asset Delivery carries them), and the foss mirrors are only for GitHub installs.
 
 ## 3. Plan B if a free host stops being free
 

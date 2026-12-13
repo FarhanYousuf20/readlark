@@ -37,7 +37,6 @@
 | Crash loop | Crash markers are written before the process dies, so the next start's log shows them |
 | Listening hours reached while the app is in the background | Card appears on the next Library visit, not as a notification |
 | Clear app data | Donation card state resets (acceptable; it may show once more) |
-| F-Droid build | Same donation link; F-Droid's own donation field points to the same page |
 
 ## Copy
 

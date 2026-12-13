@@ -12,5 +12,5 @@ work. Corresponding Source for a non-source form of such a combination shall inc
 code for the parts of this Program used as well as that of the covered work, but need not include
 the source code of those libraries.
 
-Only the `play` build flavor links those libraries. The `foss` flavor (GitHub, F-Droid) contains no
+Only the `play` build flavor links those libraries. The `foss` flavor (GitHub) contains no
 Google Play or Google Play services code; its build fails if any appears (`checkFossHasNoPlay`).

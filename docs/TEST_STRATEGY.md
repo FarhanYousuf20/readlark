@@ -198,7 +198,7 @@ Users keep books for months, so every data change must upgrade cleanly from ever
 | M6 | Model version change | Install a newer model file with a new fingerprint | Old segments for that voice become misses and are evicted by LRU, never played |
 | M7 | Backup and restore | `bmgr backupnow`, then restore onto a clean emulator (`scripts/check-restore.sh`: the app cleared stands in for a clean phone) | Books listed as missing; re-importing the same PDF restores the place to the same sentence (F09-AT07) |
 | M8 | App upgrade on device | Install release N-1 from the corpus of signed builds, use it, install N over it | Library, positions, voices and settings intact; no re-download of models (F05-AT08) |
-| M9 | Channel switch | Install the GitHub APK, then the F-Droid build with the same version base | Upgrade, not downgrade (versionCode scheme, U34). Note: Play cannot replace a differently signed build; this is documented, not tested |
+| M9 | Channel switch | Install the GitHub APK, then the Play build with the same version base | Upgrade, not downgrade (versionCode scheme, U34). Note: Play cannot replace a differently signed build; this is documented, not tested |
 
 ## 8. Attack tests from the threat model
 
@@ -275,7 +275,7 @@ Run this once per release candidate, on a cloud lab phone streamed to the browse
 
 **Install and first run**
 
-- [ ] Fresh install from each channel's build (Play internal track, GitHub APK, F-Droid build): opens to ON1, no permission prompt.
+- [ ] Fresh install from each channel's build (Play internal track, GitHub APK): opens to ON1, no permission prompt.
 - [ ] Add a PDF, Play: audio in 3 taps; no network needed.
 - [ ] Upgrade over the previous release: library, places and voices intact.
 

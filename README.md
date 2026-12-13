@@ -22,7 +22,7 @@ Readlark collects no data. There is no analytics, crash-reporting or advertising
 You need the current stable Android Studio (or JDK 21) and the Android SDK with API 36. No secrets are needed to build or run.
 
 ```bash
-./gradlew assembleFossDebug          # the build for GitHub and F-Droid: no Google Play code
+./gradlew assembleFossDebug          # the build for GitHub: no Google Play code
 ./gradlew testDebugUnitTest          # unit tests (JVM)
 ./gradlew detekt lint                # static checks, including the no-auto-play rule
 ./gradlew verifyRoborazziDebug       # screenshot tests
@@ -31,7 +31,7 @@ You need the current stable Android Studio (or JDK 21) and the Android SDK with 
 
 There are two flavors:
 
-- **`foss`** (GitHub, F-Droid) contains no Google Play or Google Play services code. The build fails if any appears. Voices download at first use.
+- **`foss`** (GitHub Releases, and anyone building from source) contains no Google Play or Google Play services code. The build fails if any appears. Voices download at first use.
 - **`play`** gets voices from on-demand Play asset packs. The models are never committed; the build copies them in and refuses any file whose size or SHA-256 differs from `models/src/main/assets/models/manifest.json`:
 
   ```bash

@@ -1,6 +1,6 @@
 # Readlark privacy policy
 
-Effective date: [launch date]. Applies to Readlark for Android from Google Play, GitHub and F-Droid.
+Effective date: [launch date]. Applies to Readlark for Android from Google Play and GitHub.
 
 **In short: Readlark does not collect, store on any server, or share any personal data. Everything stays on your phone.**
 

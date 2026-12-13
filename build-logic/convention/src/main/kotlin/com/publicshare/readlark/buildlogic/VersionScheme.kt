@@ -3,12 +3,12 @@ package com.publicshare.readlark.buildlogic
 
 /**
  * ARCHITECTURE §15, TEST_STRATEGY U34: one versionCode scheme on every channel, `base x 10 + index`,
- * so moving between GitHub, F-Droid and Play at the same version is never a downgrade by accident,
- * and F-Droid's per-ABI APKs get distinct codes.
+ * so moving between GitHub and Play at the same version is never a downgrade by accident, and the
+ * per-ABI APKs get distinct codes.
  *
  * - base comes from the version name: `major.minor.patch` gives `major x 10000 + minor x 100 + patch`.
  * - index: the universal APK [UNIVERSAL], each ABI's APK its [ABI_INDEX], the Play bundle [BUNDLE]
- *   (owner, 12 Dec 2026: above every APK, so a GitHub or F-Droid listener can move to Play at the same
+ *   (owner, 12 Dec 2026: above every APK, so a GitHub listener can move to Play at the same
  *   version).
  */
 object VersionScheme {

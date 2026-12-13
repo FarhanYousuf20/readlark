@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-3.0-or-later
-# P6-05: the foss release reproduces byte for byte, as F-Droid's check needs. Copies the source into
+# P6-05: the foss release reproduces byte for byte, so anyone can check a GitHub release against its source. Copies the source into
 # two folders at different paths, builds the unsigned foss APKs in each with no build cache, and
 # compares every APK. On a difference it lists the zip entries that differ.
 # Usage: scripts/check-reproducible.sh   (about two release builds' time)

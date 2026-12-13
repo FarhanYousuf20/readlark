@@ -642,7 +642,7 @@ Play decides which devices can install the app from the native libraries in the 
 
 - Add a tiny JNI stub library built for **both** `armeabi-v7a` and `arm64-v8a` (plus `x86_64` for emulators and Chromebooks [new]), so the bundle covers every ABI.
 - Confirm under "Supported ABIs" in Play Console's App Bundle Explorer.
-- GitHub and F-Droid builds use `splits.abi`: one APK per ABI.
+- GitHub builds use `splits.abi`: one APK per ABI.
 
 ---
 
@@ -733,7 +733,7 @@ The first-run download screen is where users form their first opinion of the app
 
 | Flavor | Mechanism |
 |---|---|
-| `foss` (GitHub, F-Droid) | `DownloadManager`. Mirrors in order: a GitHub release asset you control, then Hugging Face. `DownloadManager` doesn't fall back by itself; `DownloadManagerSource` retries with the next mirror. Both hosts support range requests, which resume needs [unverified]. |
+| `foss` (GitHub) | `DownloadManager`. Mirrors in order: a GitHub release asset you control, then Hugging Face. `DownloadManager` doesn't fall back by itself; `DownloadManagerSource` retries with the next mirror. Both hosts support range requests, which resume needs [unverified]. |
 | `play` | Play Asset Delivery on-demand asset pack. The single-pack ceiling is 1.5 GB [doc], so the 351 MB Kokoro bundle fits. |
 
 Both implement `ModelSource`, and CI builds and tests both flavors.
@@ -748,13 +748,12 @@ Both implement `ModelSource`, and CI builds and tests both flavors.
 |---|---|---|---|
 | Google Play | AAB (Play splits per ABI) | Play Asset Delivery | Play App Signing with **your own uploaded app signing key** |
 | GitHub Releases | One APK per ABI, plus a universal APK | DownloadManager | Same key |
-| F-Droid | Reproducible build | DownloadManager | Same key: F-Droid verifies the reproducible build and ships your signature |
 
 - A shared signing key lets users move between channels without "App not installed". The choice to upload your own key is made when the app is first enrolled in Play App Signing [doc]; decide it before the first Play upload.
-- **[new] versionCode scheme.** Per-ABI APKs need distinct version codes on F-Droid. One scheme everywhere (P6-05, U34): `base × 10 + index`, where base comes from `readlark.versionName` (`major × 10000 + minor × 100 + patch`) and index is 0 for the universal APK, 1 to 4 for armeabi-v7a, arm64-v8a, x86 and x86_64, and 9 for the Play bundle, above every APK, so a GitHub or F-Droid listener moves to Play at the same version as an upgrade (owner, 12 Dec 2026). Code: `VersionScheme` in build-logic.
+- **[new] versionCode scheme.** Per-ABI APKs need distinct version codes. One scheme everywhere (P6-05, U34): `base × 10 + index`, where base comes from `readlark.versionName` (`major × 10000 + minor × 100 + patch`) and index is 0 for the universal APK, 1 to 4 for armeabi-v7a, arm64-v8a, x86 and x86_64, and 9 for the Play bundle, above every APK, so a GitHub listener moves to Play at the same version as an upgrade (owner, 12 Dec 2026). Code: `VersionScheme` in build-logic.
 - **Release artifacts (P6-05).** `scripts/build-release.sh` builds the unsigned foss APKs and the play bundle from one tag into `dist/<version>/` with SHA-256 sums. The maintainer signs them on their own computer with `scripts/sign-release.sh` (A5 T-12: the key is never in the repository or in CI; owner, 12 Dec 2026). The build is reproducible: no dependency-info block, no VCS info, no build cache; `scripts/check-reproducible.sh` builds twice at different paths and compares every APK byte for byte.
-- **[new] F-Droid acceptance risks:** the MediaPipe AAR contains prebuilt native code, and F-Droid requires building from source; the `play` flavor's Play libraries must not appear in the `foss` dependency graph at all; downloading models from Hugging Face may earn an anti-feature label. Ask on the F-Droid forum before building around it.
-- **Launch assets:** README with a demo GIF recorded with the debug overlay on a cheap phone at 2x, an architecture diagram (§3), a Play listing, an F-Droid listing, and a blog post such as "Running Kokoro on Android with MediaPipe".
+- **No F-Droid (owner, 13 Dec 2026):** Readlark ships on Google Play and as signed APKs on GitHub Releases only. The `foss` flavor stays for GitHub and for anyone building from source.
+- **Launch assets:** README with a demo GIF recorded with the debug overlay on a cheap phone at 2x, an architecture diagram (§3), a Play listing, and a blog post such as "Running Kokoro on Android with MediaPipe".
 
 ---
 
@@ -884,7 +883,6 @@ Record every result in this document, with the device, Android version, app comm
 | Clean reflow quality | Users judge the app by whether it reads footers aloud | Golden corpus (§4.7), E8 early, PdfBox fallback |
 | androidx.pdf beta API churn | Rework in `:app` | `PdfTextSource` wrapper, pin the version |
 | Scope is large for one developer | The repo never ships | v1 / v1.1 split (§1); v1.1 is behind v1 interfaces |
-| F-Droid rejects the MediaPipe binary | No F-Droid listing | Ask early (§15); GitHub releases still work |
 | 16 KB memory page size: Play requires app updates with native code to support 16 KB pages from 2027-02-01 [src 12-02] | Play updates blocked | Check the ELF segment alignment of MediaPipe's `.so` files and our JNI stub (`zipalign -c -P 16 -v 4` and `llvm-objdump -p`), and test on a 16 KB emulator image. If MediaPipe isn't aligned, raise it upstream early. |
 | Name collision with existing store apps | Rename churn after launch | Pick the final name before the repo goes public; keep package and module names neutral until then |
 

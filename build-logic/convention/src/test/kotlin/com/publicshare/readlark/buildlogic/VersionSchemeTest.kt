@@ -27,7 +27,7 @@ class VersionSchemeTest {
     }
 
     @Test fun theBundleIsAboveEveryApkOfTheSameVersion() {
-        // Owner, 12 Dec 2026: a GitHub or F-Droid listener can move to Play at the same version.
+        // Owner, 12 Dec 2026: a GitHub listener can move to Play at the same version.
         val bundle = VersionScheme.code("2.0.0", null, bundle = true)
         assertTrue(all("2.0.0").all { it <= bundle })
     }
@@ -40,7 +40,7 @@ class VersionSchemeTest {
     }
 
     @Test fun theSameArtifactHasTheSameCodeWhicheverChannelBuildsIt() {
-        // GitHub and F-Droid build the same foss APKs from the same source: the code depends on nothing else.
+        // A release and anyone's rebuild of it give the same foss APKs: the code depends on nothing else.
         abis.forEach { assertEquals(VersionScheme.code("1.3.0", it), VersionScheme.code("1.3.0", it)) }
     }
 

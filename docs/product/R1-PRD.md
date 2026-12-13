@@ -17,7 +17,7 @@ Listeners have more text than audio for it, and today's apps are either robotic 
 | G1 | Playback never breaks mid-word | 0 mid-word breaks; ≤ 0.1 buffering pauses per listening hour on Live configurations | Soak tests; local diagnostics log |
 | G2 | Fast start | First audio ≤ 1.5 s (p95) after tapping play on a cached or system-voice document; ≤ 3 taps from opening a PDF | Instrumented test; manual timing |
 | G3 | Exact resume | Resumes in the same sentence in 100% of resume tests, including after process death | Automated tests |
-| G4 | Reach (portfolio) | 500 GitHub stars and 5,000 installs within 90 days of launch | GitHub, Play Console, F-Droid |
+| G4 | Reach (portfolio) | 500 GitHub stars and 5,000 installs within 90 days of launch | GitHub, Play Console |
 | G5 | Quality | Play rating ≥ 4.5 with ≥ 50 ratings; user-perceived crash rate < 1.09% and ANR rate < 0.47% (Play's bad-behaviour thresholds, *from memory*) | Play Console Android vitals |
 | G6 | Career return | ≥ 3 inbound job or freelance contacts within 90 days | Your inbox |
 
@@ -126,7 +126,7 @@ There is no analytics SDK and no telemetry. The events below are written only to
 | AndroidX PDF | 1.0.0-beta01 | API changes before stable |
 | Media3 (ExoPlayer, MediaSessionService) | Stable; `ForwardingSimpleBasePlayer` is `@UnstableApi` | Pin the version |
 | Hilt, Room, DataStore, Compose | Stable | Low |
-| Google Play, F-Droid | Store review | 12 testers × 14 days closed test |
+| Google Play | Store review | 12 testers × 14 days closed test |
 
 ## Risks
 

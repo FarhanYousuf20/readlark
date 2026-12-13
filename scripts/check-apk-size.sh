@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # TEST_STRATEGY §9, NFR-SIZE-01 (P6-01a): Readlark's release download is 30 MB or less per ABI, no
 # model file is ever inside an APK, and the download grows by no more than 5% over the last release.
-# Every per-ABI foss APK (P6-05: GitHub and F-Droid ship one per ABI) must be within the budget; the
+# Every per-ABI foss APK (P6-05: GitHub Releases ship one per ABI) must be within the budget; the
 # growth check follows the arm64-v8a APK, the largest (MediaPipe ships arm64 only). The universal APK
 # is reported too. Every APK of both flavors is checked for models (play's models are asset packs).
 # Usage: scripts/check-apk-size.sh   (after a release, record its size in config/apk-size-baseline)

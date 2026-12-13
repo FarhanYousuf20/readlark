@@ -47,7 +47,7 @@ Done when: the fingerprint is in `README.md` and the keystore exists in exactly 
 **P0-05 Cloud test lab.** Create the cloud test lab project on the free plan (no billing account). Create a service account for CI with the test lab role only. Put its key in GitHub Actions secrets as `CLOUD_TEST_LAB_SA_KEY`.
 Done when: a sample instrumented test from Android's template runs on one real phone from a CI job.
 
-**P0-06 F-Droid early question.** Open a request-for-packaging issue that asks whether MediaPipe's prebuilt native code is acceptable, and whether the `foss` flavor plan (no Play libraries) works (ADR 14, A1).
+**P0-06 F-Droid early question.** *Dropped (owner, 13 Dec 2026): no F-Droid release.* Open a request-for-packaging issue that asks whether MediaPipe's prebuilt native code is acceptable, and whether the `foss` flavor plan (no Play libraries) works (ADR 14, A1).
 Done when: the issue link is in the decision log, with the answer once it arrives.
 
 **P0-07 Model mirror.** Confirm the Kokoro-82M and Phonon licences allow redistribution (Apache-2.0 per the architecture). Upload the exact model files to a GitHub release in the repo as the second mirror. Record each file's size and SHA-256 in `docs/ARCHITECTURE.md` §14.
@@ -270,8 +270,8 @@ Done when: those emulator profiles pass and Play's pre-launch report shows no wa
 **P6-04 Accessibility on devices.** The five device checks in `design/ACCESSIBILITY.md`.
 Done when: all five are ticked in the release issue.
 
-**P6-05 Release builds.** Signing from CI secrets, per-ABI APKs for GitHub, AAB for Play, reproducible F-Droid build, versionCode scheme `base x 10 + abiIndex`.
-Done when: the three artifacts build from one tag and the F-Droid build reproduces byte for byte.
+**P6-05 Release builds.** Signing from CI secrets, per-ABI APKs for GitHub, AAB for Play, reproducible build, versionCode scheme `base x 10 + abiIndex`.
+Done when: the APKs and the AAB build from one tag and the build reproduces byte for byte (no F-Droid, owner 13 Dec 2026).
 Signing (owner, 12 Dec 2026): by hand on the maintainer's computer (`scripts/sign-release.sh`), not from CI secrets, as A5 T-12 requires; the build makes unsigned artifacts.
 
 **P6-06 Store kit.** Listing, screenshots, data safety ("no data collected"), content rating, privacy policy, from L1.
@@ -281,7 +281,7 @@ Done when: every item on the L1 checklist is ticked.
 Done when: 14 days have passed with 12 or more opted-in testers, no P0 bug is open, and Play allows production access.
 
 **P6-08 Launch.** Run the pre-release manual checklist (TEST_STRATEGY §11), then follow L2.
-Done when: v1.0.0 is live on Play, GitHub and F-Droid (or the F-Droid submission is open), with the same version and fingerprint.
+Done when: v1.0.0 is live on Play and GitHub Releases, with the same version and fingerprint (no F-Droid, owner 13 Dec 2026).
 
 ---
 

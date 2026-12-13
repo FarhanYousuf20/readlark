@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # P6-05: the maintainer signs the release on their own computer (A5 T-12, owner 12 Dec 2026: the key
 # is never in the repository or in CI). Signs what scripts/build-release.sh put in dist/<version>/:
-#   - each APK with the app signing key (GitHub Releases; F-Droid copies this signature onto its own,
-#     byte-identical build, so one key covers every channel, ARCHITECTURE §15)
+#   - each APK with the app signing key (GitHub Releases; the same key as Play's app signing key, so a
+#     listener can move between them, ARCHITECTURE §15)
 #   - the play bundle with the upload key (Play App Signing then signs for devices with the app key)
 # Passwords are asked for by the tools, never passed on the command line or stored.
 #

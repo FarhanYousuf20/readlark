@@ -4,7 +4,7 @@ Dec 2, 2026
 
 ## 1. Summary
 
-This kit gets Audio Reader through Google Play review on the first try, and covers GitHub and F-Droid too. Rules were checked against Google's own pages on 2 Dec 2026 (sources in section 12). Run it alongside Phases 1 to 5 of the build, because the account steps take days and the closed test takes 14.
+This kit gets Audio Reader through Google Play review on the first try, and covers GitHub releases too (no F-Droid, owner 13 Dec 2026). Rules were checked against Google's own pages on 2 Dec 2026 (sources in section 12). Run it alongside Phases 1 to 5 of the build, because the account steps take days and the closed test takes 14.
 
 **The short version.** The app is about as simple as Play reviews get: no data collected, no ads, no purchases, no accounts, no sensitive permissions. The only declaration that needs real work is the foreground service for background audio, which needs a short screen-recorded video. The slowest part is the closed test: 12 testers opted in for 14 days in a row before production unlocks.
 
@@ -20,9 +20,9 @@ This kit gets Audio Reader through Google Play review on the first try, and cove
 | Date | What | Effect on us |
 | --- | --- | --- |
 | 31 Aug 2026 (passed) | New apps and updates must target Android 16, API 36 | Our targetSdk is 36 already (NFR-SDK-01) |
-| 30 Sep 2026 (passed) | Android developer verification enforced in Brazil, Indonesia, Singapore, Thailand | Play apps are covered by the Play account; see section 5 for GitHub and F-Droid |
+| 30 Sep 2026 (passed) | Android developer verification enforced in Brazil, Indonesia, Singapore, Thailand | Play apps are covered by the Play account; see section 5 for GitHub |
 | 1 Feb 2027 | Play blocks updates that do not support 16 KB memory pages | We support 16 KB from the first build (E-16k emulator, P6-03) |
-| 2027, date not announced | Developer verification goes global | Register the package and signing key for GitHub and F-Droid builds (section 5) |
+| 2027, date not announced | Developer verification goes global | Register the package and signing key for GitHub builds (section 5) |
 | About Aug 2027 \[A\] | Likely next target API step (API 37), following Google's yearly pattern | Plan an update in summer 2027 |
 | Launch: about mid-March 2027 \[A\] | 12 weeks part-time from the spike, plus the 14-day closed test | Start recruiting testers in December |
 
@@ -58,7 +58,7 @@ This kit gets Audio Reader through Google Play review on the first try, and cove
 | Target API | New apps and updates target Android 16 (API 36) since 31 Aug 2026; the extension window to 1 Nov 2026 is closed | targetSdk 36, minSdk 28 | CI lint, P6-03 |
 | 16 KB memory pages | Apps targeting Android 15+ must support 16 KB pages on 64-bit devices; updates without it are blocked from 1 Feb 2027 | MediaPipe and any other native libraries aligned to 16 KB; AGP packaging with uncompressed, aligned `.so` files | E-16k emulator nightly; Play Console's App bundle explorer shows 16 KB status |
 | 64-bit | 64-bit native code required where native code ships | `arm64-v8a` for neural voices; `armeabi-v7a` and x86 builds carry no MediaPipe and use the phone voice (ARCHITECTURE §11.6) | Bundle explorer |
-| Format | Android App Bundle (AAB) for new apps on Play | AAB for Play; per-ABI APKs for GitHub and F-Droid | P6-05 |
+| Format | Android App Bundle (AAB) for new apps on Play | AAB for Play; per-ABI APKs for GitHub | P6-05 |
 | Play App Signing | Required for AAB | Upload key held by you; Play holds the app key. Publish both fingerprints | P0-04 |
 | Download size | AAB base under Play's download limit; large files go in asset packs | App under 30 MB per ABI (NFR-SIZE-01); voice models in an on-demand asset pack in the `play` flavor, never in the base | `apkanalyzer` in CI; check Play's current asset pack limits at P5-03 \[A\] |
 | Foreground service type | Apps targeting Android 14+ must declare each foreground service type in the manifest and in Play Console | `mediaPlayback` only | Section 4 |
@@ -103,7 +103,7 @@ No storage, photo, location, contacts, accessibility service, `QUERY_ALL_PACKAGE
 
 **Payments.** The donation link (GitHub Sponsors or similar) opens in the browser and unlocks nothing. That keeps it outside Play's payments policy, which covers in-app purchases of digital goods \[A: re-read the Payments policy at P6-06\].
 
-## 5. Distribution outside Play: GitHub and F-Droid
+## 5. Distribution outside Play: GitHub
 
 Android now asks that apps on certified phones come from a verified developer, even when they are not installed from Play.
 
@@ -111,21 +111,18 @@ Android now asks that apps on certified phones come from a verified developer, e
 | --- | --- |
 | Announced | 25 Aug 2025 |
 | Enforced since | 30 Sep 2026 in Brazil, Indonesia, Singapore and Thailand, for apps from seven participating stores (Play, Samsung, Xiaomi and others) |
-| Not yet covered | Direct APK downloads and other stores, including GitHub and F-Droid |
+| Not yet covered | Direct APK downloads and other stores, including GitHub |
 | Global | Planned for 2027; no date announced as of 2 Dec 2026 |
 | Full-distribution account | $25 and identity verification; you register your package names and signing keys |
 | Free limited tier | For students and hobbyists, up to 20 devices; too small for a public app |
 | User escape hatch | A one-time advanced setting with a 24-hour wait lets users install unverified apps; `adb` installs still work |
-| F-Droid's position | Opposed (open letter, 24 Feb 2026); its future under the policy is not settled |
 
 **What to do**
 
-1. Your Play developer account is already a verified identity. When the global rollout opens registration, register the package name and the one signing key used for Play, GitHub and F-Droid (A1 ADR 14 already uses one key) \[A: check whether the Play account covers this or needs a separate step\].
-2. Make the F-Droid build reproducible (P6-05). F-Droid can then ship the APK signed with your key, so one registered key covers every channel. If F-Droid signs with its own key instead, that key must also be registered.
-3. Ask F-Droid about this in the same early issue as MediaPipe's native code (P0-06).
+1. Your Play developer account is already a verified identity. When the global rollout opens registration, register the package name and the one signing key used for Play and GitHub (A1 ADR 14 already uses one key) \[A: check whether the Play account covers this or needs a separate step\].
 4. Say plainly on the GitHub release page which signing fingerprint to expect.
 
-This does not block v1: GitHub and F-Droid installs keep working until the global date, and Play installs are unaffected.
+This does not block v1: GitHub installs keep working until the global date, and Play installs are unaffected.
 
 ## 6. App name check
 
@@ -146,7 +143,7 @@ This does not block v1: GitHub and F-Droid installs keep working until the globa
 **Before you commit to any name (P0-08)**
 
 - Search the trademark databases by hand: USPTO, EUIPO and WIPO's Global Brand Database, classes 9 (software) and 41 (education and entertainment). A web search is not a trademark search \[A\].
-- Check the name on Google Play in the US, UK and India store fronts, F-Droid, and GitHub.
+- Check the name on Google Play in the US, UK and India store fronts, and GitHub.
 - Check the `.app` or `.org` domain and the GitHub organisation name.
 - Choose the package name once, for example `app.readlark` or `io.github.<you>.readlark`. It can never change on Play.
 
@@ -244,7 +241,7 @@ Play requires a privacy policy URL for every app, and the policy must match the 
 
 > ### Readlark privacy policy
 >
-> Effective date: \[launch date\]. Applies to Readlark for Android from Google Play, GitHub and F-Droid.
+> Effective date: \[launch date\]. Applies to Readlark for Android from Google Play and GitHub.
 >
 > **In short: Readlark does not collect, store on any server, or share any personal data. Everything stays on your phone.**
 >
@@ -328,7 +325,7 @@ Tick every line before sending the first production release for review. Lines ma
 
 - [ ] B2 pre-release manual checklist done on a real phone (TEST\_STRATEGY §11).
 - [ ] Staged rollout plan from L2 ready (first stage 5%), with the stop rules.
-- [ ] GitHub release and F-Droid submission prepared with the same version and fingerprint (section 5).
+- [ ] GitHub release prepared with the same version and fingerprint (section 5).
 
 ## 12. Sources and open questions
 
@@ -346,7 +343,6 @@ Tick every line before sending the first production release for review. Lines ma
 **Open questions**
 
 1. **App name.** Readlark was chosen on 3 Dec 2026. Still to do: the hand trademark search and the package name (section 6, P0-08).
-2. **Does the Play developer account cover developer verification for GitHub and F-Droid builds,** or is a separate registration needed once the global rollout opens? Check when Google publishes the 2027 date.
-3. **F-Droid's answer** on MediaPipe's prebuilt native code and on verification (P0-06).
+2. **Does the Play developer account cover developer verification for GitHub builds,** or is a separate registration needed once the global rollout opens? Check when Google publishes the 2027 date.
 4. **Voice model size** for the listing and the download screen: about 300 to 350 MB depending on the build chosen after the spike (E1).
 5. **Category:** Books & Reference is recommended; Productivity is the alternative if early installs come mostly from students and work documents.

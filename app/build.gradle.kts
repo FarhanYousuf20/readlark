@@ -71,7 +71,7 @@ val askedForBundle = gradle.startParameter.taskNames.any { it.substringAfterLast
 val appVersionName: String = providers.gradleProperty("readlark.versionName").get().trim()
 
 android {
-    // ARCHITECTURE §14, §15: `foss` (GitHub, F-Droid) downloads models with DownloadManager; `play`
+    // ARCHITECTURE §14, §15: `foss` (GitHub) downloads models with DownloadManager; `play`
     // gets them from Play Asset Delivery packs. Same application id: a listener can switch channels.
     flavorDimensions += "store"
     productFlavors {
@@ -106,7 +106,7 @@ android {
             excludes += "lib/*/libmediapipe_tasks_jni.so"
         }
     }
-    // P6-05, ARCHITECTURE §11.6 and §15: GitHub and F-Droid ship one APK per ABI, plus a universal APK.
+    // P6-05, ARCHITECTURE §11.6 and §15: GitHub Releases ship one APK per ABI, plus a universal APK.
     // Play gets the bundle, which splits per ABI itself; AGP refuses a bundle while APK splits are on
     // (issuetracker 402800800), so a build asked for a bundle turns them off. Bundles and APKs are
     // therefore built in separate Gradle runs (scripts/build-release.sh).
@@ -118,7 +118,7 @@ android {
             isUniversalApk = true
         }
     }
-    // P6-05: reproducible builds (F-Droid compares its build with ours byte for byte). No block of
+    // P6-05: reproducible builds (anyone can rebuild a GitHub release from its tag and get the same bytes). No block of
     // dependency data encrypted for Google in the APK, and no record of the git commit, which depends on
     // the checkout.
     dependenciesInfo {

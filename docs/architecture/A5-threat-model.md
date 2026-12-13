@@ -8,7 +8,7 @@ Audio Reader has no server, no accounts and no telemetry, so the attack surface 
 | --- | --- | --- |
 | What the user reads (PDF content, titles, reading history) | Private; can reveal health, legal, religious or work matters | Phone only: SAF URI grants, extract.db, library.db, segment cache |
 | Integrity of the voice model file | It is a native-code input; a swapped file could crash or exploit the engine | `models/<sha>/` in internal storage |
-| Release signing key (one key for Play, GitHub, F-Droid) | Whoever holds it can ship an update every user installs | Offline, password manager plus encrypted backup; never in CI secrets for v1 |
+| Release signing key (one key for Play and GitHub) | Whoever holds it can ship an update every user installs | Offline, password manager plus encrypted backup; never in CI secrets for v1 |
 | GitHub account and model release assets | Source of the foss download and of the code | GitHub, 2FA |
 | Play Console account | Store listing and updates | Google, 2FA |
 | User trust | The whole positioning is "private, free, no tracking" | Store listings, privacy policy |
@@ -35,9 +35,9 @@ Audio Reader has no server, no accounts and no telemetry, so the attack surface 
 | T-07 | Information disclosure | Diagnostics posted publicly on GitHub reveal what the user reads | Medium | High | The log stores hashes, never text, titles, file names or paths (A4 §3, I-rule in §16 of the architecture); user sees the file before sending; test AT-05. |
 | T-08 | Information disclosure | Cloud backup carries reading history to Google servers | Medium | Medium | Back up only library.db and DataStore; titles stay in backup, so the privacy policy and Data safety form say so; a setting excludes the library from backup \[A, decide in U4\]. |
 | T-09 | Information disclosure | Media notification and lock screen show the book title | High | Low | Expected behaviour; a setting "Hide title on lock screen" uses a generic title. |
-| T-10 | Tampering | A malicious dependency or GitHub Action enters the build | Low | High | Pin dependency versions and Gradle verification metadata (checksums); pin Actions by commit SHA; Dependabot alerts; F-Droid builds from source, which is a second independent check. |
-| T-11 | Spoofing | Someone uploads a repackaged "Audio Reader" with malware | Medium | High | Publish the signing certificate fingerprint in the README and on the website; tell users to install only from Play, F-Droid or GitHub releases. |
-| T-12 | Elevation | The signing key leaks | Low | Critical | Key never in the repo or in CI for v1 (manual release signing); Play App Signing holds the Play key with upload key separation \[A, confirm one-key plan still works with F-Droid reproducible builds\]. |
+| T-10 | Tampering | A malicious dependency or GitHub Action enters the build | Low | High | Pin dependency versions and Gradle verification metadata (checksums); pin Actions by commit SHA; Dependabot alerts; the reproducible build lets anyone rebuild a GitHub release and compare. |
+| T-11 | Spoofing | Someone uploads a repackaged "Audio Reader" with malware | Medium | High | Publish the signing certificate fingerprint in the README and on the website; tell users to install only from Play or GitHub releases. |
+| T-12 | Elevation | The signing key leaks | Low | Critical | Key never in the repo or in CI for v1 (manual release signing); Play App Signing holds the Play key with upload key separation. |
 | T-13 | Repudiation | A user claims the app sent data off the phone | Low | Medium | No network code except the model download (checked by AT-06); the network security config allows only the two mirror hosts in the foss flavor. A library's own uploader is refused in-process before any lookup (`NoUrlConnections`, P5-06: MediaPipe's TTS library posts usage stats to Google; ARCHITECTURE §14). |
 | T-14 | Denial of service | A model that crashes the engine every start traps the user | Medium | Medium | Crash markers step down the engine ladder (§11.4); the system voice always works. |
 

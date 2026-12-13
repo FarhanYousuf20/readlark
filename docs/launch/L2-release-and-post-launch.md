@@ -35,10 +35,10 @@ Each stage has an entry rule, a minimum time, and an exit rule. Never skip a sta
 | Open testing (optional) | Anyone who joins from the listing | Production access granted | 7 days | Skip if the closed test went well. Use it if the closed test found playback stops on any phone model, to widen the device spread before production |
 | Production 5% | Random 5% of new installs and updates | Closed or open exit | 2 days, and at least 100 installs \[A\] | No stop rule hit (section 3) |
 | Production 20% |  | 5% exit | 3 days | No stop rule hit |
-| Production 50% |  | 20% exit | 3 days | No stop rule hit. Publish the GitHub release now, and tag for F-Droid |
+| Production 50% |  | 20% exit | 3 days | No stop rule hit. Publish the GitHub release now |
 | Production 100% | Everyone | 50% exit |  | Announce (section 7) |
 
-**Why GitHub and F-Droid wait for 50%.** Play can halt a rollout; a GitHub download or an F-Droid build cannot be recalled. Ship them once Play has shown the build is safe on a few hundred phones. F-Droid builds from the tag on its own schedule, often days later.
+**Why GitHub waits for 50%.** Play can halt a rollout; a GitHub download cannot be recalled. Publish it once Play has shown the build is safe on a few hundred phones.
 
 **Every later update** follows the same path with shorter times: internal, then production 20% for 2 days, 50% for 2 days, 100%. Any update that touches playback, the scheduler, storage or migrations goes back to the full path, including 5%.
 
@@ -77,7 +77,7 @@ If any rule below fires during a staged rollout, **halt the rollout in Play Cons
 | Metric | Where | Week 1 | Week 2 | Week 3 | Week 4 |
 | --- | --- | --- | --- | --- | --- |
 | Monthly active devices | Play statistics |  |  |  |  |
-| New installs: Play, GitHub, F-Droid \[A: F-Droid publishes no per-app counts\] | Play, GitHub API |  |  |  |  |
+| New installs: Play, GitHub | Play, GitHub API |  |  |  |  |
 | Listing visitors to installers | Play acquisition |  |  |  |  |
 | Uninstalls | Play statistics |  |  |  |  |
 | Rating and count | Play |  |  |  |  |
@@ -152,7 +152,6 @@ The two strongest assets are rare in this category: **open source** and **no ads
 
 - Show HN on Hacker News ("Show HN: an offline, open-source PDF reader that reads aloud").
 - Reddit: r/androidapps, r/fossdroid, r/audiobooks; r/dyslexia and r/Blind only if their rules allow, framed as asking for accessibility feedback.
-- F-Droid forum and the IzzyOnDroid repository as a faster early channel.
 - Lists: awesome-android-apps, privacy-focused app lists, "open-source alternatives to Speechify" pages.
 - XDA Developers forum thread for bug reports from enthusiasts.
 

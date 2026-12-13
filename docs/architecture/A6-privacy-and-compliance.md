@@ -64,7 +64,6 @@ Hosted as a plain page in the GitHub repo (GitHub Pages) and linked from the sto
 | CCPA / CPRA | No (no collection, no sale, under thresholds) | Nothing. |
 | COPPA | No (not directed at children; 13+) | Target audience 13+. |
 | Google Play Developer Program policies | Yes | Data safety form, foreground service declaration, accessibility of the listing, no misleading claims ("human-like" is fine, "best" is not). |
-| F-Droid inclusion policy | Yes for that channel | No proprietary blobs in the foss build. The MediaPipe native library may be an issue (architecture §15); ask early. Anti-features to expect: "NonFreeNet" is unlikely because mirrors are open hosts \[A\]. |
 | Accessibility (EU Accessibility Act) | Possibly, for e-book related services; a free app by a micro-enterprise is exempt in most member states \[A\] | Meet WCAG AA anyway (U5). |
 | Copyright | Users read their own PDFs; the app does not distribute content | No audio export or sharing of generated audio in v1. Revisit if export is ever added. |
 | Open-source licences | Yes | GPLv3-or-later app, Apache-2.0 TTS modules, licence screen listing every dependency and the voice model licence and attribution. |

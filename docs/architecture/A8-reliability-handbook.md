@@ -13,7 +13,6 @@ An offline app has no servers to go down, so "reliability" here means two things
 | GitHub release / Hugging Face mirror | Asset removed, rate-limited, slow | Download falls to the next mirror; E-DL-04 if all fail | Two mirrors, retries with backoff | Monthly check of release download counts; a scheduled CI job that does a HEAD request on each mirror weekly and opens an issue on failure |
 | Play Asset Delivery | Pack not delivered, needs confirmation | Waiting state on the download screen | Map PAD states to E-DL errors; system voice works meanwhile | Play Console pre-launch report, vitals |
 | Google Play policy | Update rejected, new target SDK deadline, 16 KB page rule | No updates reach users | Calendar of deadlines (L2), pre-launch report on every release | Play Console email; policy blog |
-| F-Droid build | Build fails on F-Droid's server, binary rejected | foss users stuck on an old version | Reproducible build, ask early about MediaPipe | F-Droid build log; their monitor |
 | New Android release | Background restrictions, foreground service rules change | Playback stops in background on new OS | Test on the beta OS in the cloud lab or emulator each spring | Android beta release notes; issues |
 | Storage | Phone full | E-STO-01 / E-STO-02 | LRU eviction, space checks | Diagnostics |
 
