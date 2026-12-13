@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- I9 for Android 11 and older (API 28 to 30): the same set as data_extraction_rules.xml.
+     Keep the two files in step (BackupRulesTest). -->
+<full-backup-content>
+    <include domain="database" path="library.db" />
+    <include domain="database" path="library.db-wal" />
+    <include domain="database" path="library.db-shm" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

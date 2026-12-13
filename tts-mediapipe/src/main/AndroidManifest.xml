@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Kokoro's GPU delegate uses the phone's OpenCL driver. From Android 12 an app targeting API 31+
+             can load a vendor's public native library only if it declares it, so without these the delegate
+             could not open OpenCL and MediaPipe silently ran Kokoro on the CPU (owner's POCO X6 Neo, Mali-G57,
+             9 Dec 2026: "Failed to initialize kernel"). None is required: a phone without one still installs,
+             and Kokoro there is not compatible (GPU only, owner 8 Dec 2026). No permission is involved. -->
+        <uses-native-library android:name="libOpenCL.so" android:required="false" />
+        <uses-native-library android:name="libOpenCL-car.so" android:required="false" />
+        <uses-native-library android:name="libOpenCL-pixel.so" android:required="false" />
+        <uses-native-library android:name="libGLES_mali.so" android:required="false" />
+        <uses-native-library android:name="libPVROCL.so" android:required="false" />
+    </application>
+</manifest>

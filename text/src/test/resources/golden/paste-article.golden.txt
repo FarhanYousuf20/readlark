@@ -1,0 +1,12 @@
+# pipelineVersion 3
+# pages 0:OK
+P 0 13 | The Lamp at Night
+    @ 0:0-17 « The Lamp at Night »
+S 1 51 | Doctor Hale lit the lamp at nine thirty and read until the oil ran out.
+    @ 0:19-80 « Dr. Hale lit the lamp at 9:30 and read until the oil ran out. »
+S 1 32 | It was, she wrote, "the best light in the house."
+    @ 0:81-130 « It was, she wrote, “the best⏎light in the house.” »
+P 1 73 | The information in her notes, about one thousand two hundred fifty pages of it, is now online at link.
+    @ 0:131-226 « The infor-⏎mation in her notes, about 1,250 pages of it, is now online at www.example.org/hale. »
+P 2 24 | She died in nineteen twenty-one.
+    @ 0:228-245 « She died in 1921. »

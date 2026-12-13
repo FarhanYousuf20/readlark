@@ -1,0 +1,4 @@
+words.txt: every lowercase a-z entry of 3 to 20 letters from web2, Webster's Second International
+Dictionary (1934), as shipped in /usr/share/dict/web2 (FreeBSD/macOS). Its README states: "The 1934
+copyright has lapsed, according to the supplier." Public domain. Used only for dehyphenation (F06).
+Sorted with LC_ALL=C sort -u.

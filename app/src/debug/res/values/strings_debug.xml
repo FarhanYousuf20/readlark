@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only copy for the responsive sample (P1-04). Not shipped in release builds. -->
+<resources>
+    <string name="debug_sample_title">Responsive sample</string>
+    <string name="debug_sample_heading">Pride and Prejudice</string>
+    <string name="debug_sample_meta">Chapter 3 · 38% · about 2 h 05 min left</string>
+    <string name="debug_sample_body">It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.</string>
+    <string name="debug_sample_action">Continue listening</string>
+    <string name="debug_sample_caption">The voice keeps up at 1.5x on this phone.</string>
+    <!-- Debug demo menu (P1-08). Not shipped in release builds. -->
+    <string name="debug_menu_launcher">Readlark demo menu</string>
+    <string name="debug_menu_title">Demo menu</string>
+    <string name="debug_menu_view">View</string>
+    <string name="debug_menu_theme">Theme</string>
+    <string name="debug_menu_font_scale">Font scale</string>
+    <string name="debug_menu_overrides">Overrides</string>
+    <string name="debug_menu_fake_synth">Synthesizer</string>
+    <string name="debug_menu_thermal">Thermal state</string>
+    <string name="debug_menu_force_32bit">Behave as a 32-bit phone</string>
+    <string name="debug_menu_force_low_ram">Behave as a low-RAM phone</string>
+    <string name="debug_menu_pipeline_bump">pipelineVersion bump</string>
+    <string name="debug_menu_clock">Clock</string>
+    <string name="debug_menu_zone">Time zone</string>
+    <string name="debug_menu_pick">Pick a screen from the drawer</string>
+    <string name="debug_menu_not_built">Not built yet</string>
+    <!-- PL1 design board (P3-13): the board's own headings. -->
+    <string name="debug_pl1_title">Mini player</string>
+    <string name="debug_pl1_paused">Paused</string>
+    <string name="debug_pl1_playing">Playing</string>
+    <string name="debug_pl1_preparing">Preparing</string>
+    <string name="debug_pl1_finished">Finished</string>
+</resources>

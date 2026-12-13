@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+# Blocks commits that contain keys, passwords, keystores or env files.
+# Install with scripts/install-hooks.sh. Run on everything with: .githooks/pre-commit --all
+set -euo pipefail
+
+if [[ "${1:-}" == "--all" ]]; then
+  files=$(git ls-files)
+else
+  files=$(git diff --cached --name-only --diff-filter=ACMR)
+fi
+[[ -z "$files" ]] && exit 0
+
+fail=0
+report() { echo "pre-commit: $1" >&2; fail=1; }
+
+# 1. Files that must never be committed.
+while IFS= read -r f; do
+  case "$f" in
+    *.jks|*.keystore|*.p12|*.pem|*.key|*keystore.properties|*signing.properties|*service-account*.json|*google-services.json|.env|.env.*)
+      [[ "$f" == ".env.example" ]] || report "blocked file: $f" ;;
+  esac
+done <<< "$files"
+
+# 2. Secret patterns inside text files.
+patterns=(
+  '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+  'AIza[0-9A-Za-z_-]{35}'
+  'gh[pousr]_[0-9A-Za-z]{36,}'
+  'github_pat_[0-9A-Za-z_]{40,}'
+  'AKIA[0-9A-Z]{16}'
+  'xox[baprs]-[0-9A-Za-z-]{10,}'
+  '"private_key"[[:space:]]*:'
+  '(store|key)Password[[:space:]]*[=:][[:space:]]*["'"'"'][^"'"'"'$]{4,}'
+)
+while IFS= read -r f; do
+  [[ -f "$f" ]] || continue
+  [[ "$f" == ".githooks/pre-commit" ]] && continue
+  if file --mime "$f" | grep -q 'charset=binary'; then continue; fi
+  for p in "${patterns[@]}"; do
+    if [[ "${1:-}" == "--all" ]]; then
+      grep -nE -- "$p" "$f" >/dev/null 2>&1 && report "possible secret in $f (pattern: $p)"
+    else
+      git show ":$f" 2>/dev/null | grep -nE -- "$p" >/dev/null 2>&1 && report "possible secret in $f (pattern: $p)"
+    fi
+  done
+done <<< "$files"
+
+if [[ $fail -ne 0 ]]; then
+  echo "pre-commit: commit blocked. Remove the secret, rotate it if it was ever pushed, and keep secrets in CI secrets or a password manager." >&2
+  exit 1
+fi

@@ -1,0 +1,33 @@
+Readlark reads your PDFs aloud with your phone's own voice, right on your phone. Put your phone in your pocket, lock the screen, and keep listening on the bus, the train or the walk home. When you come back, it starts at the exact sentence where you stopped.
+
+Free forever. No ads. No account. No tracking.
+
+WHY LISTENERS USE IT
+• Keeps reading with the screen off, for hours, without stopping by itself
+• Picks up at the same sentence, even after a restart
+• Highlights each sentence on the real PDF page, or in a clean, resizable text view
+• Skips running headers, footers and page numbers, so you hear the book, not the layout
+• Works offline. Your documents never leave your phone
+
+LISTEN YOUR WAY
+• Speed from 0.5x to 3x. Readlark tells you honestly which speeds your phone can voice live and which need a few seconds to prepare
+• Sleep timer that fades out at the end of a sentence, or at the end of the chapter
+• Headset, car and lock-screen controls: 30 seconds back and forward, play and pause
+• Tap any sentence to start reading from there
+• Light and dark themes that follow your phone
+
+VOICES Readlark starts with your phone's own voice, so you can listen the moment you open a PDF. On phones that can run it, you can download an optional natural-sounding voice (a one-time download, on Wi-Fi by default). It runs entirely on your phone. Readlark measures your phone first and only offers what will play smoothly.
+
+YOUR DOCUMENTS
+• Open a PDF from your files, share one from email or chat, or paste text
+• Scanned PDFs without a text layer are detected and explained, not read as silence
+• Remove a book and its audio is gone from your phone
+
+PRIVATE BY DESIGN Readlark collects no data. There is no account, no analytics and no advertising. The only time it uses the internet is to download a voice you asked for. A local diagnostics log stays on your phone unless you choose to share it.
+
+OPEN SOURCE Readlark is free and open-source software (GPL-3.0). The code is on GitHub, where you can report problems, suggest features or check exactly what the app does. If it helps you, you can support development with an optional donation; nothing in the app is locked.
+
+Good to know
+• English only for now
+• Reads PDFs and pasted text. EPUB and web pages are not supported yet
+• Scanned, image-only pages cannot be read aloud yet

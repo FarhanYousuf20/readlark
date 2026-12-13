@@ -1,0 +1,6 @@
+# pipelineVersion 3
+# pages 0:OK
+P 0 24 | المنارة على الجزيرة. 灯台は島にあります。
+    @ 0:0-31 « المنارة على الجزيرة.⏎灯台は島にあります。 »
+P 1 24 | The lighthouse is on the island.
+    @ 0:32-64 « The lighthouse is on the island. »

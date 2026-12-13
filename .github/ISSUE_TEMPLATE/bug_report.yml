@@ -1,0 +1,56 @@
+# P5-06, L2: the bug template that Settings › Diagnostics › Share links to
+# (issues/new?template=bug_report.yml). Nothing here is sent by the app; the person fills it in.
+name: Something went wrong
+description: Playback stopped, the place was lost, a voice failed, or something else broke.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please don't paste book titles, file names or text from your books.
+        Readlark's diagnostics never contain them, so you can attach the shared file as it is.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model
+      placeholder: Pixel 6a
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "16"
+    validations:
+      required: true
+  - type: dropdown
+    id: voice
+    attributes:
+      label: Voice
+      options:
+        - Natural
+        - Natural, lighter
+        - Phone voice
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Readlark version
+      description: Settings › About shows it.
+      placeholder: 0.1.0
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        In Readlark: Settings › Diagnostics › Share diagnostics. Attach the file here, or paste its text.
+      render: text

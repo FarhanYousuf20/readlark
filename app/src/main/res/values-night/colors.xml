@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Window background before Compose draws: tokens.json `paper` (dark). Checked by ThemeTokensTest. -->
+<resources>
+    <color name="paper">#071A1D</color>
+</resources>

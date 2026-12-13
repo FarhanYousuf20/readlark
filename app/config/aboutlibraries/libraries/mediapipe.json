@@ -1,0 +1,9 @@
+{
+  "uniqueId": "com.google.mediapipe:tasks-audio",
+  "name": "MediaPipe Text-to-Speech",
+  "description": "Runs the natural voice on the phone.",
+  "website": "https://ai.google.dev/edge/mediapipe",
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

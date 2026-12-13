@@ -1,0 +1,16 @@
+# pipelineVersion 3
+# pages 0:OK
+S 0 100 | The keeper shall maintain the light in good working order at all times, including during storms, fog and periods of reduced visibility,
+    @ 0:0-135 « The keeper shall maintain the light in good working order at all times, including⏎during storms, fog and periods of reduced visibility, »
+S 0 118 | and shall record every failure of the mechanism in the log provided for that purpose, which shall be inspected by the board at least once in every calendar year;
+    @ 0:136-297 « and shall record every failure⏎of the mechanism in the log provided for that purpose, which shall be inspected by⏎the board at least once in every calendar year; »
+S 0 72 | furthermore, the keeper shall not leave the island without the written permission of the board,
+    @ 0:298-393 « furthermore, the keeper shall not⏎leave the island without the written permission of the board, »
+P 0 82 | except in an emergency that endangers life, in which case he shall inform the board as soon as he reasonably can.
+    @ 0:394-507 « except in an emergency⏎that endangers life, in which case he shall inform the board as soon as he reasonably⏎can. »
+S 1 70 | Notwithstanding anything in the foregoing provisions the board may at its sole discretion
+    @ 0:508-597 « Notwithstanding anything in the foregoing provisions the board may at its sole⏎discretion »
+S 1 81 | and without giving any reason whatsoever terminate this agreement by notice in writing delivered by hand
+    @ 0:598-702 « and without giving any reason whatsoever terminate this agreement by⏎notice in writing delivered by hand »
+P 1 49 | or sent by registered post to the last known address of the keeper
+    @ 0:703-769 « or sent by registered post to the last known⏎address of the keeper »

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>ST5 Licences</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}
+.li{display:flex;gap:16px;align-items:center;min-height:56px;padding:8px 16px}
+.li .grow{flex:1;min-width:0}
+.sec{margin:20px 16px 4px;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.4px;color:var(--primary)}
+.card{background:var(--paper-raised);border-radius:20px;box-shadow:0 0 0 1px var(--rule)}
+.dialog{position:absolute;left:24px;right:24px;background:var(--paper-raised);border-radius:28px;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+[data-theme="dark"] .dialog{box-shadow:0 0 0 1px var(--rule)}
+.skel{background:var(--paper-sunken);border-radius:8px}
+.field{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--outline);padding:12px 16px}
+.field.focus{box-shadow:inset 0 0 0 2px var(--primary)}
+.field.err{box-shadow:inset 0 0 0 2px var(--danger)}
+.seg2{display:flex;border-radius:16px;box-shadow:inset 0 0 0 1px var(--outline);overflow:hidden}
+.seg2 button{flex:1;height:48px;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:700}
+.seg2 button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+.danger{color:var(--danger)}
+.arc{position:absolute;inset:-4px;width:80px;height:80px;stroke:var(--on-deep);fill:none;stroke-width:1.6}
+
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="inset-top"></div>
+  <header class="appbar" style="padding-left:4px">
+    <button class="iconbtn" type="button" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button><h1 class="t-title-lg title" style="margin:0">Licences</h1>
+  </header>
+  <ul class="list" style="flex:1;overflow:hidden">
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">Natural voice model (Kokoro-82M)</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">MediaPipe Text-to-Speech</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">AndroidX Media3</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">AndroidX PDF</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">PdfBox-Android</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">Manrope font</span><span class="t-caption muted" style="display:block">SIL Open Font License 1.1</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">Material Symbols</span><span class="t-caption muted" style="display:block">Apache-2.0</span></span></li>
+    <li class="li"><span class="grow"><span class="t-body" style="display:block">Lighter voice model (Phonon)</span><span class="t-caption muted" style="display:block">See model card [A]</span></span></li>
+  </ul>
+  <div class="inset-bottom"></div>
+</main>
+</body>
+</html>

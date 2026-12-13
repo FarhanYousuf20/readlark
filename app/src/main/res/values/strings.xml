@@ -1,0 +1,438 @@
+<resources>
+    <string name="app_name">Readlark</string>
+    <!-- Play button content descriptions (DESIGN_SYSTEM.md › Play button) -->
+    <string name="play_button_play">Play</string>
+    <string name="play_button_pause">Pause</string>
+    <string name="play_button_preparing">Preparing audio</string>
+    <string name="play_button_replay">Play again from the start</string>
+    <!-- Player card transport (F03 › Copy) and scrubber (RD1) -->
+    <string name="player_previous_sentence">Previous sentence</string>
+    <string name="player_next_sentence">Next sentence</string>
+    <string name="player_back_30">Back 30 seconds</string>
+    <string name="player_forward_30">Forward 30 seconds</string>
+    <string name="player_position">Position in chapter</string>
+    <string name="player_card_label">Player</string>
+    <string name="mini_player_label">Now playing</string>
+    <string name="mini_player_meta">Page %1$d · %2$s</string>
+    <!-- PL2 end of book (F03). -->
+    <string name="finished_banner_lead">Finished.</string>
+    <string name="finished_banner_rest">The book is marked as listened in your library.</string>
+    <string name="restart_title">Start %1$s again from the beginning?</string>
+    <string name="action_start_again">Start again</string>
+    <string name="timer_chip_off">Sleep timer off</string>
+    <string name="timer_chip_end_of_chapter">End of ch.</string>
+    <string name="timer_chip_end_of_chapter_description">Sleep timer, end of chapter</string>
+    <!-- PL4 sleep timer sheet (F08). -->
+    <string name="sleep_timer_title">Sleep timer</string>
+    <string name="sleep_timer_helper">Stops at the end of a sentence with a 2 s fade. Your place is saved.</string>
+    <string name="sleep_timer_running">Stops at %1$s left of %2$d min, at the end of a sentence.</string>
+    <string name="sleep_timer_chapter">Stops at the end of chapter %1$d</string>
+    <string name="timer_preset_minutes">%1$d min</string>
+    <string name="timer_preset_extend">+ %1$d min</string>
+    <string name="timer_preset_end_of_chapter">End of chapter</string>
+    <string name="action_turn_off">Turn off</string>
+    <!-- PL6 long wait offer (F04). -->
+    <string name="long_wait_offer">Use the faster voice for smoother playback?</string>
+    <string name="action_switch">Switch</string>
+    <string name="time_left_hours">%1$d h %2$d min left</string>
+    <string name="time_left_whole_hours">%1$d h left</string>
+    <string name="time_left_minutes">%1$d min left</string>
+    <!-- Book row (DESIGN_SYSTEM.md › Book row; LB1, LB2) -->
+    <string name="book_row_finished">Finished</string>
+    <!-- %1$s is the book title, so TalkBack says which import it cancels (owner, 4 Dec 2026). -->
+    <string name="book_row_cancel_import">Cancel import of %1$s</string>
+    <string name="book_row_listened">%1$d%% listened</string>
+    <!-- Speed slider: TalkBack value (DESIGN_SYSTEM.md › Speed slider) -->
+    <string name="speed_slider_label">Speed</string>
+    <string name="speed_value_live">%1$.1f times, live</string>
+    <string name="speed_value_ahead">%1$.1f times, prepares ahead</string>
+    <string name="speed_value_plain">%1$.1f times</string>
+    <string-array name="speed_ticks">
+        <item>0.5x</item>
+        <item>1x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+        <item>2.5x</item>
+        <item>3x</item>
+    </string-array>
+    <!-- A4 error catalogue (docs/specs/00-overview-and-errors.md), exact words. -->
+    <string name="error_imp_01">This file isn\'t a PDF, so it can\'t be read aloud.</string>
+    <string name="error_imp_03">We couldn\'t open this PDF. It may be damaged.</string>
+    <!-- E-STO-02 has no title in the catalogue; this is its "Situation" column. -->
+    <string name="error_sto_02_title">Out of space</string>
+    <string name="error_sto_02">Your phone is out of space. Free some space to keep listening.</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_open_storage">Open storage</string>
+    <string name="action_not_now">Not now</string>
+    <string name="action_ok">OK</string>
+    <string name="action_details">Details</string>
+    <string name="action_choose_file">Choose file</string>
+    <string name="action_open_settings">Open settings</string>
+    <!-- SH3 and the error catalogue (00-overview-and-errors.md) -->
+    <string name="error_imp_02_title">This PDF is locked</string>
+    <string name="error_imp_02">This PDF is locked with a password. Unlock it in another app, then add it again.</string>
+    <string name="error_imp_05_title">File not found</string>
+    <string name="error_imp_05">We lost access to this file. Please choose it again.</string>
+    <!-- E-TTS-04 (owner, 5 Dec 2026). -->
+    <string name="error_tts_04">One sentence couldn\'t be read aloud and was skipped.</string>
+    <string name="error_tts_03_title">No text-to-speech voice</string>
+    <string name="error_tts_03">Your phone has no text-to-speech voice. Install one to listen.</string>
+    <string name="error_tts_01">The natural voice stopped working, so we switched to your phone\'s voice.</string>
+    <string name="error_sto_01">Storage is full. Older listening cache was cleared to keep playing.</string>
+    <string name="error_sys_01">Something went wrong. Your place in the book is saved.</string>
+    <!-- RD1, F07 Copy; PL6 status lines from F04 and the error catalogue -->
+    <string name="reader_back">Back to library</string>
+    <string name="reader_page_view">Page view</string>
+    <string name="reader_text_view">Text view</string>
+    <string name="reader_view_group">View</string>
+    <string name="reader_chapters">Chapters</string>
+    <!-- RD2 text view (F07). -->
+    <string name="text_size_title">Text size</string>
+    <string name="text_size_value">%1$d sp</string>
+    <string name="text_size_reset">Reset to %1$d</string>
+    <string name="action_done">Done</string>
+    <string-array name="text_size_ticks">
+        <item>14</item>
+        <item>18</item>
+        <item>24</item>
+        <item>32</item>
+    </string-array>
+    <string name="scan_divider">Page %1$d is a scan</string>
+    <string name="scan_only_book">This PDF has no text we can read. It looks like a scan.</string>
+    <string name="action_read_from_here">Read from here</string>
+    <string name="action_copy">Copy</string>
+    <string name="reader_location">Chapter %1$d · Page %2$d</string>
+    <!-- RD1 player card (P4-08d), in the words of the RD1 mockup. -->
+    <string name="reader_chapter_of">Chapter %1$d of %2$d</string>
+    <!-- F07 Copy: the scroll-away chip. -->
+    <string name="reader_back_to_sentence">Back to the sentence</string>
+    <string name="reader_position_description">Chapter %1$d, %2$d of %3$d minutes</string>
+    <string name="page_error">This page couldn\'t be shown. The audio is not affected.</string>
+    <!-- Drafted (RD1-error: three failures in a row suggest Text view); owner to confirm. -->
+    <string name="page_error_repeated">This page couldn\'t be shown. The audio is not affected, and Text view shows the same words.</string>
+    <string name="scan_banner_lead">This page is a scan, so it can\'t be read aloud yet.</string>
+    <string name="scan_banner_rest">Playback skips to page %1$d.</string>
+    <plurals name="preparing_status">
+        <item quantity="one">Preparing audio, about %1$d second</item>
+        <item quantity="other">Preparing audio, about %1$d seconds</item>
+    </plurals>
+    <!-- PL6 for a wait of a minute or more (owner, 10 Dec 2026): whole minutes, rounded up (F04) -->
+    <plurals name="preparing_status_minutes">
+        <item quantity="one">Preparing audio, about %1$d minute</item>
+        <item quantity="other">Preparing audio, about %1$d minutes</item>
+    </plurals>
+    <string name="speed_chip_description">Speed %1$s times. Change speed</string>
+    <!-- PL3 speed sheet (F04). -->
+    <string name="speed_value">%1$.1fx</string>
+    <string name="speed_preset">%1$.1f</string>
+    <string name="speed_presets_group">Quick speeds</string>
+    <string name="tag_live">Live</string>
+    <string name="tag_ahead">Ahead</string>
+    <string name="tag_unavailable">Unavailable</string>
+    <string name="speed_caption_live">With the %1$s voice, this phone keeps up to %2$s live. Faster than that, audio is prepared ahead and may pause briefly between sentences.</string>
+    <string name="speed_caption_ahead">At %1$s, audio is prepared ahead. Expect short pauses at sentence ends, about %2$s in total for this chapter.</string>
+    <string name="speed_caption_ahead_short">At %1$s, audio is prepared ahead.</string>
+    <string name="speed_caption_phone">Your phone\'s voice keeps up at any speed.</string>
+    <string name="speed_caption_unavailable">%1$s is too fast for this voice on this phone. Try the %2$s voice.</string>
+    <!-- F04 unavailable, when there is no faster voice to suggest (P4-09: the phone voice only). -->
+    <string name="speed_caption_unavailable_alone">%1$s is too fast for this voice on this phone.</string>
+    <plurals name="wait_seconds">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+    <plurals name="wait_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <string name="action_use_for_all_books">Use for all books</string>
+    <plurals name="timer_chip_description">
+        <item quantity="one">Sleep timer, %1$d minute left</item>
+        <item quantity="other">Sleep timer, %1$d minutes left</item>
+    </plurals>
+    <!-- LB4, F02 -->
+    <string name="action_close">Close</string>
+    <string name="book_action_rename">Rename</string>
+    <!-- Drafted (P4-05; owner asked for Rename): LB4's Rename dialog, F02 "1 to 120 chars". -->
+    <string name="rename_title">Rename</string>
+    <string name="rename_field">Title</string>
+    <string name="action_save">Save</string>
+    <string name="book_action_details">Details</string>
+    <string name="book_action_remove">Remove from library</string>
+    <string name="book_details_caption">Details</string>
+    <string name="book_details_file">File name</string>
+    <string name="book_details_pages">Pages</string>
+    <string name="book_details_text_found">Text found</string>
+    <string name="book_details_text_found_value">On %1$d of %2$d pages</string>
+    <string name="book_details_size">Size</string>
+    <string name="book_details_cache">Listening cache</string>
+    <string name="book_details_added">Added</string>
+    <!-- LB5, F02 Copy: remove is final, no Undo -->
+    <string name="remove_title">Remove \"%1$s\"?</string>
+    <string name="remove_message">Its listening cache (%1$d MB) is deleted too. The PDF file itself stays on your phone.</string>
+    <string name="action_cancel">Cancel</string>
+    <!-- LB3, F01 Copy -->
+    <string name="paste_title">Paste text</string>
+    <string name="paste_field_title">Title</string>
+    <string name="paste_field_text">Text</string>
+    <string name="paste_hint">Paste or type text to listen to</string>
+    <string name="action_save_and_listen">Save and listen</string>
+    <string name="paste_local_only">Saved on this phone only</string>
+    <string name="paste_count">%1$s of %2$s characters</string>
+    <plurals name="paste_too_long">
+        <item quantity="one">Too long by %1$s character</item>
+        <item quantity="other">Too long by %1$s characters</item>
+    </plurals>
+    <!-- Drafted (P4-04): writing the pasted text failed; the text stays on screen. -->
+    <string name="paste_save_failed">Couldn\'t save this text. Try again.</string>
+    <string name="paste_discard_title">Discard this text?</string>
+    <string name="paste_discard_message">The text you pasted is not saved yet.</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep editing</string>
+    <!-- LB2 rows, F01 Copy -->
+    <string name="import_adding">Adding…</string>
+    <string name="import_reading_pages">Reading pages…</string>
+    <!-- Drafted (P4-04): a PDF with no metadata title and no file name. -->
+    <string name="import_untitled">Untitled PDF</string>
+    <string name="action_remove">Remove</string>
+    <!-- SH4: confirmations are snackbars; remove is final, no Undo (F02; owner, 4 Dec 2026) -->
+    <string name="removed_book">Removed. %1$d MB freed.</string>
+    <string name="cache_cleared">Listening cache cleared. %1$d MB freed.</string>
+    <!-- ST1 Settings (F09). -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_listening">Listening</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_more">More</string>
+    <string name="settings_voice">Voice</string>
+    <string name="settings_voice_live">%1$s · live up to %2$.1fx</string>
+    <string name="settings_voice_any_speed">%1$s · live at any speed</string>
+    <string name="settings_voice_ahead">%1$s · prepares ahead</string>
+    <string name="settings_default_speed">Default speed</string>
+    <string name="settings_default_speed_helper">%1$.1fx for new books</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_hide_title">Hide title on lock screen</string>
+    <string name="settings_hide_title_helper">Shows \"Readlark · Listening\"</string>
+    <string name="settings_no_backup">Keep library out of backups</string>
+    <string name="settings_no_backup_helper">Books and places are not copied to Google backup. Applies the next time the app starts.</string>
+    <string name="settings_mobile_data">Download voices on mobile data</string>
+    <string name="settings_storage">Storage</string>
+    <string name="settings_storage_summary">%1$d MB voice · %2$d MB cache</string>
+    <string name="settings_storage_cache">%1$d MB cache</string>
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="settings_about">About Readlark</string>
+    <!-- F11 First run: ON1 Welcome and the first-run cards in the Library and Reader. -->
+    <string name="welcome_brand">Readlark</string>
+    <string name="welcome_headline">Your PDFs, read aloud. Even with the screen off.</string>
+    <string name="welcome_sub">Natural voices that run on your phone. Free, with no account and no ads.</string>
+    <string name="welcome_tag_offline">Offline</string>
+    <string name="welcome_tag_resume">Exact resume</string>
+    <string name="welcome_tag_private">Private</string>
+    <string name="action_add_a_pdf">Add a PDF</string>
+    <string name="welcome_quote_before">The valley was quiet before dawn.</string>
+    <string name="welcome_quote_spoken">The engine did not roar; it hummed, and the hum carried the whole valley.</string>
+    <string name="first_import_hint">The Reader opens by itself as soon as page 1 is ready, usually within 2 seconds. The rest keeps loading while you listen.</string>
+    <string name="first_import_scan">The sample book has text, so you can hear the app right away.</string>
+    <string name="ready_status">Tap play to start.</string>
+    <string name="ready_hint">Tap any sentence to start from there. It keeps playing with the screen off.</string>
+    <string name="offer_title">Try the natural voice</string>
+    <string name="offer_body">Sounds closer to a person reading. One %1$d MB download, then it works offline.</string>
+    <string name="offer_live">Live up to %1$s on this phone</string>
+    <string name="offer_untested">Speed tested after download</string>
+    <string name="action_download_on_wifi">Download on Wi-Fi</string>
+    <string name="first_download_title">Downloading natural voice</string>
+    <string name="first_download_detail">%1$d%% · %2$d of %3$d MB · Wi-Fi only</string>
+    <string name="first_download_detail_mobile">%1$d%% · %2$d of %3$d MB</string>
+    <string name="first_download_description">Natural voice download, %1$d%%</string>
+    <!-- The system download notification's title (F05): the voice, never a book. -->
+    <string name="voice_download_title">Natural voice</string>
+    <string name="voice_ready_snackbar">Natural voice is ready. It takes over at the next sentence.</string>
+    <!-- ST4 About (F10). -->
+    <string name="about_title">About</string>
+    <string name="about_app_name">Readlark</string>
+    <string name="about_version">Version %1$s · free and open source</string>
+    <string name="about_source">Source code</string>
+    <string name="about_source_detail">GPLv3 · GitHub</string>
+    <string name="about_privacy">Privacy policy</string>
+    <string name="about_privacy_detail">Collects nothing</string>
+    <string name="about_licences">Licences</string>
+    <string name="about_support">Support the project</string>
+    <string name="about_support_detail">Optional. The app stays free either way.</string>
+    <string name="error_no_browser">No browser found to open this link.</string>
+    <!-- ST5 Licences (F10). Entries come from the build (P4-14); these are the hand-kept ones. -->
+    <string name="licences_title">Licences</string>
+    <string name="licence_open_description">Open the full licence</string>
+    <string name="licence_kokoro">Natural voice model (Kokoro-82M)</string>
+    <string name="licence_phonon">Lighter voice model (Phonon)</string>
+    <string name="licence_manrope">Manrope font</string>
+    <string name="licence_material_symbols">Material Symbols</string>
+    <string name="licence_apache">Apache-2.0</string>
+    <string name="licence_ofl">SIL Open Font License 1.1</string>
+    <string name="licence_model_card">See model card</string>
+    <!-- ST2 Storage (F09). The app is "Readlark" on screen, never the working name. -->
+    <string name="storage_title">Storage</string>
+    <string name="storage_uses">Readlark uses</string>
+    <string name="storage_mb">%1$s MB</string>
+    <string name="storage_free">%1$.1f GB free on this phone</string>
+    <string name="storage_voice">Natural voice</string>
+    <string name="storage_voice_not_installed">Not installed</string>
+    <string name="storage_cache">Listening cache</string>
+    <string name="storage_cache_detail">%1$s MB · audio made ahead, rebuilt when needed</string>
+    <string name="storage_books">Books</string>
+    <plurals name="storage_books_detail">
+        <item quantity="one">%1$s MB · %2$d document</item>
+        <item quantity="other">%1$s MB · %2$d documents</item>
+    </plurals>
+    <string name="storage_cache_helper">Clearing the cache never loses your place. The book you are listening to keeps its next 90 seconds.</string>
+    <string name="action_clear">Clear</string>
+    <string name="remove_voice_title">Remove the natural voice?</string>
+    <string name="remove_voice_message">This frees %1$s MB. Your phone\'s voice will be used instead.</string>
+    <!-- VO1 Voices (F05). -->
+    <string name="voices_title">Voices</string>
+    <string name="voices_intro">Tested on this phone. Speeds shown are what it can keep up with live.</string>
+    <string name="voices_intro_short">Tested on this phone.</string>
+    <string name="voices_group">Reading voice</string>
+    <string name="voice_natural">Natural</string>
+    <string name="voice_natural_lighter">Natural, lighter</string>
+    <string name="voice_phone">Phone voice</string>
+    <string name="voice_about_natural">Studio-quality voice</string>
+    <string name="voice_about_lighter">Faster on older phones</string>
+    <string name="voice_about_phone">Your phone\'s built-in voice</string>
+    <string name="voice_always_available">always available</string>
+    <string name="voice_installed">installed</string>
+    <string name="voice_size">%1$d MB</string>
+    <string name="voice_details_separator">" · "</string>
+    <string name="voice_tag_live_up_to">Live up to %1$.1fx</string>
+    <string name="voice_tag_ahead_above">Prepares ahead above</string>
+    <string name="voice_tag_any_speed">Live at any speed</string>
+    <string name="voice_tag_ahead_only">Prepares ahead at every speed</string>
+    <string name="voice_paused_problem">Paused after a problem</string>
+    <string name="voices_ahead_lead">Prepares ahead</string>
+    <string name="voices_ahead_rest">means the app makes audio before you reach it. Playback never cuts a word, but it may wait a moment at a sentence end.</string>
+    <string name="voices_files_use">Voice files use %1$d MB</string>
+    <string name="action_download">Download</string>
+    <!-- VO2 Natural voice download (F05). -->
+    <string name="download_title">Natural voice</string>
+    <string name="voice_works_offline">works offline</string>
+    <string name="download_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="download_downloading">Downloading</string>
+    <string name="download_verifying">Checking the file…</string>
+    <string name="download_installing">Installing…</string>
+    <string name="download_no_space">Not enough space</string>
+    <string name="download_failed">Couldn\'t download</string>
+    <string name="download_progress">%1$d of %2$d MB · %3$d%%</string>
+    <string name="download_paused_at">Paused at %1$d MB</string>
+    <plurals name="download_minutes_left">
+        <item quantity="one">about %d min left</item>
+        <item quantity="other">about %d min left</item>
+    </plurals>
+    <string name="download_under_a_minute">less than a minute left</string>
+    <string name="download_on_wifi">On Wi-Fi. You can keep listening with the phone voice; the download carries on in the background.</string>
+    <string name="download_mobile_data">Use mobile data</string>
+    <string name="download_progress_description">Download %1$d%%</string>
+    <string name="action_pause">Pause</string>
+    <!-- VO3 benchmark (F05). -->
+    <string name="test_running">Testing this voice on your phone…</string>
+    <plurals name="test_seconds_left">
+        <item quantity="one">About %d second left. This checks how fast your phone can make this voice.</item>
+        <item quantity="other">About %d seconds left. This checks how fast your phone can make this voice.</item>
+    </plurals>
+    <plurals name="test_progress_description">
+        <item quantity="one">Testing, about %d second left</item>
+        <item quantity="other">Testing, about %d seconds left</item>
+    </plurals>
+    <string name="test_cooling">The test starts when your phone is cooler.</string>
+    <string name="test_wait_listening">Testing starts when you pause listening.</string>
+    <string name="test_starting">Starting the voice…</string>
+    <string name="test_ready">Ready</string>
+    <string name="test_result_live">This phone keeps up to %1$.1fx live with this voice.</string>
+    <string name="test_result_ahead">On this phone this voice prepares audio ahead, so you may hear short pauses.</string>
+    <string name="action_make_default">Make default</string>
+    <string name="action_keep_current">Keep current</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry">Retry</string>
+    <string name="error_dl_01">You need about %1$d MB free to download this voice.</string>
+    <string name="error_dl_02">Waiting for Wi-Fi. You can allow mobile data instead.</string>
+    <string name="error_dl_03">The download was damaged. Trying again.</string>
+    <string name="error_dl_04">The voice couldn\'t be downloaded. Please try later.</string>
+    <string name="action_test_again">Test again</string>
+    <string name="error_dl_05">This voice needs a newer phone. Your phone\'s built-in voice will keep working.</string>
+    <string name="voice_removed">Natural voice removed. %1$d MB freed.</string>
+    <!-- SH5, F10 Copy (app name per CLAUDE.md: users see Readlark) -->
+    <string name="donation_label">Support the project</string>
+    <string name="donation_title">10 hours of listening</string>
+    <string name="donation_body">Readlark is free, with no ads and no tracking. If it helps you, you can support the project. It stays free either way.</string>
+    <string name="action_support">Support the project</string>
+    <string name="action_no_thanks">No thanks</string>
+    <string name="donation_dismiss">Dismiss for good</string>
+    <string name="cooling_down">Cooling down…</string>
+    <string name="error_ply_03">Audio continues by itself in a moment.</string>
+    <!-- F01 copy -->
+    <string name="import_already_in_library">Already in your library</string>
+    <string name="action_back">Back</string>
+    <!-- ST3 Diagnostics (F10) -->
+    <string name="diagnostics_title">Diagnostics</string>
+    <string name="diagnostics_empty">Nothing logged in the last 7 days.</string>
+    <string name="diagnostics_intro">A private log kept on this phone for 7 days. Nothing is sent unless you share it.</string>
+    <string name="diagnostics_entry">%1$s · %2$s</string>
+    <plurals name="diagnostics_footer">
+        <item quantity="one">%1$s MB · %2$d event. Shared logs never contain book text, titles or file names.</item>
+        <item quantity="other">%1$s MB · %2$d events. Shared logs never contain book text, titles or file names.</item>
+    </plurals>
+    <string name="action_share_diagnostics">Share diagnostics</string>
+    <string name="diagnostics_cleared">Diagnostics cleared</string>
+    <string name="diagnostics_share_text">Readlark diagnostics are attached. To report a problem: %1$s</string>
+    <string name="diagnostics_header">Readlark diagnostics (no book text, titles or file names)</string>
+    <string name="diag_event_book_loaded">Book opened</string>
+    <string name="diag_event_first_audio">First audio</string>
+    <string name="diag_event_playback_stall">Waited for audio</string>
+    <string name="diag_event_minute">Listening check</string>
+    <string name="diag_event_speed_change">Speed changed</string>
+    <string name="diag_event_thermal">Phone temperature</string>
+    <string name="diag_event_sleep_timer">Sleep timer ended</string>
+    <string name="diag_event_cache_evict">Listening cache cleared</string>
+    <string name="diag_event_error_shown">Message shown</string>
+    <string name="diag_event_import_result">Import</string>
+    <string name="diag_event_other">Event</string>
+    <!-- LB1 Library -->
+    <string name="library_title">Library</string>
+    <!-- F02 meta line: "{state} · {pages} pages · {relative date}" (P4-05). -->
+    <string name="meta_separator">" · "</string>
+    <string name="meta_playing">Playing</string>
+    <string name="meta_finished">Finished</string>
+    <string name="meta_pasted">Pasted text</string>
+    <string name="meta_new">new</string>
+    <plurals name="meta_pages">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+    <plurals name="meta_characters">
+        <item quantity="one">%1$s character</item>
+        <item quantity="other">%1$s characters</item>
+    </plurals>
+    <string name="date_today">today</string>
+    <string name="date_yesterday">yesterday</string>
+    <plurals name="date_days_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+    <plurals name="library_count">
+        <item quantity="one">%1$d document · last read first</item>
+        <item quantity="other">%1$d documents · last read first</item>
+    </plurals>
+    <!-- F02 Empty; U1 -->
+    <string name="library_empty_title">Add a PDF to start listening.</string>
+    <string name="library_empty_body">Your books stay on this phone. Nothing is uploaded.</string>
+    <string name="action_add_pdf">Add PDF</string>
+    <string name="action_paste_text">Paste text</string>
+    <string name="action_try_sample">Try the sample</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_more">More options</string>
+    <!-- The voice chip: shows the voice's name; TalkBack hears what it does -->
+    <string name="voice_chip_description">Voice: %1$s. Change voice</string>
+    <string name="menu_voice">Voice: %1$s</string>
+    <!-- SH1: the mockup's label for the skeleton list -->
+    <string name="library_loading">Loading your library</string>
+</resources>

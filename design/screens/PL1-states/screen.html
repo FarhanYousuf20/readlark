@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>PL1 Mini player states</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}
+.li{display:flex;gap:16px;align-items:center;min-height:56px;padding:8px 16px}
+.li .grow{flex:1;min-width:0}
+.sec{margin:20px 16px 4px;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.4px;color:var(--primary)}
+.card{background:var(--paper-raised);border-radius:20px;box-shadow:0 0 0 1px var(--rule)}
+.dialog{position:absolute;left:24px;right:24px;background:var(--paper-raised);border-radius:28px;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+[data-theme="dark"] .dialog{box-shadow:0 0 0 1px var(--rule)}
+.skel{background:var(--paper-sunken);border-radius:8px}
+.field{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--outline);padding:12px 16px}
+.field.focus{box-shadow:inset 0 0 0 2px var(--primary)}
+.field.err{box-shadow:inset 0 0 0 2px var(--danger)}
+.seg2{display:flex;border-radius:16px;box-shadow:inset 0 0 0 1px var(--outline);overflow:hidden}
+.seg2 button{flex:1;height:48px;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:700}
+.seg2 button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+.danger{color:var(--danger)}
+.arc{position:absolute;inset:-4px;width:80px;height:80px;stroke:var(--on-deep);fill:none;stroke-width:1.6}
+
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="inset-top"></div>
+  <header class="appbar" style="">
+    <h1 class="t-title-lg title" style="margin:0">Mini player</h1>
+  </header>
+  <div style="display:flex;flex-direction:column;gap:6px;padding-top:4px">
+    <p class="t-caption muted" style="margin:0 24px">Paused</p>
+  <section class="mini-player" aria-label="Now playing" style="flex:none">
+    <div class="progress" style="border-radius:0;height:3px" aria-hidden="true"><i style="width:41%"></i></div>
+    <div style="display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px">
+      <div class="cover" style="width:36px;height:48px;border-radius:10px;font-size:16px" aria-hidden="true">Q</div>
+      <div style="flex:1;min-width:0">
+        <div class="t-label" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">The Quiet Engine</div>
+        <div class="t-caption muted">Page 128 · 2 h 10 min left</div>
+      </div>
+      <button class="play play-sm" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+  </section>
+    <p class="t-caption muted" style="margin:6px 24px 0">Playing</p>
+  <section class="mini-player" aria-label="Now playing" style="flex:none">
+    <div class="progress" style="border-radius:0;height:3px" aria-hidden="true"><i style="width:41%"></i></div>
+    <div style="display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px">
+      <div class="cover" style="width:36px;height:48px;border-radius:10px;font-size:16px" aria-hidden="true">Q</div>
+      <div style="flex:1;min-width:0">
+        <div class="t-label" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">The Quiet Engine</div>
+        <div class="t-caption muted">Page 128 · 2 h 10 min left</div>
+      </div>
+      <button class="play play-sm" type="button" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+    </div>
+  </section>
+    <p class="t-caption muted" style="margin:6px 24px 0">Preparing</p>
+  <section class="mini-player" aria-label="Now playing" style="flex:none">
+    <div class="progress" style="border-radius:0;height:3px" aria-hidden="true"><i style="width:41%"></i></div>
+    <div style="display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px">
+      <div class="cover" style="width:36px;height:48px;border-radius:10px;font-size:16px" aria-hidden="true">Q</div>
+      <div style="flex:1;min-width:0">
+        <div class="t-label" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">The Quiet Engine</div>
+        <div class="t-caption muted">Preparing audio, about 8 s</div>
+      </div>
+      <button class="play play-sm" type="button" aria-label="Preparing audio. Pause" style="position:relative"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg viewBox="0 0 24 24" style="position:absolute;inset:-3px;width:54px;height:54px;stroke:var(--on-deep);fill:none;stroke-width:1.6" aria-hidden="true"><circle cx="12" cy="12" r="11" stroke-dasharray="18 52" stroke-linecap="round"/></svg></button>
+    </div>
+  </section>
+    <p class="t-caption muted" style="margin:6px 24px 0">Finished</p>
+  <section class="mini-player" aria-label="Now playing" style="flex:none">
+    <div class="progress" style="border-radius:0;height:3px" aria-hidden="true"><i style="width:41%"></i></div>
+    <div style="display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px">
+      <div class="cover" style="width:36px;height:48px;border-radius:10px;font-size:16px" aria-hidden="true">Q</div>
+      <div style="flex:1;min-width:0">
+        <div class="t-label" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">The Quiet Engine</div>
+        <div class="t-caption muted">Finished · tap to play again</div>
+      </div>
+      <button class="play play-sm" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+  </section>
+  </div>
+</main>
+</body>
+</html>

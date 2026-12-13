@@ -1,0 +1,22 @@
+# pipelineVersion 3
+# pages 0:OK
+P 0 30 | Measuring Light Loss in Coastal Lenses
+    @ 0:0-38 « Measuring Light Loss in Coastal Lenses »
+P 1 16 | A. Rivera and M. Okafor
+    @ 0:39-62 « A. Rivera and M. Okafor »
+S 2 61 | Coastal lights lose about twelve point five percent of their output each decade.
+    @ 0:63-127 « Coastal lights lose about 12.5% of their⏎output each decade [3]. »
+P 2 62 | Salt deposits on the lens are the main cause, although heat damage also plays a part.
+    @ 0:128-268 « Salt deposits on⏎the lens are the main cause (Smith,⏎2020), although heat damage also plays a⏎part (Jones et al., 2019; Lee and Park,⏎2021). »
+S 3 71 | We measured forty lights between nineteen ninety to two thousand and again in twenty fifteen.
+    @ 0:269-327 « We measured 40 lights between⏎1990–2000 and again in 2015. »
+S 3 24 | Figure three shows the results.
+    @ 0:328-353 « Fig. 3⏎shows the results. »
+P 3 15 | The data are at link.
+    @ 0:354-402 « The data are at⏎https://example.com/lenses [12]. »
+S 4 23 | The second column starts here.
+    @ 0:403-433 « The second column starts here. »
+P 4 89 | Cleaning restored most of the loss, that is the damage is reversible, but only if the lens is cleaned at least twice a year.
+    @ 0:434-555 « Cleaning⏎restored most of the loss, i.e. the⏎damage is reversible, but only if the⏎lens is cleaned at least twice a year. »
+P 5 69 | Future work will look at for example automated cleaning, cost, et cetera. We thank the keepers.
+    @ 0:556-638 « Future work will look at e.g.⏎automated cleaning, cost, etc. We thank⏎the keepers. »

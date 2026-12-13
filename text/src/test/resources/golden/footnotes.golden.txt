@@ -1,0 +1,14 @@
+# pipelineVersion 3
+# pages 0:OK 1:OK
+S 0 58 | The lens was made in Paris in eighteen seventy-two and shipped in forty crates.
+    @ 0:0-63 « The lens was made in Paris in 1872 and shipped in forty crates. »
+S 0 99 | It arrived damaged, and the keeper spent the whole of that first winter repairing it by hand with tools he made himself from scrap iron,
+    @ 0:64-200 « It arrived damaged,⏎and the keeper spent the whole of that first winter repairing it by hand with tools⏎he made himself from scrap iron, »
+P 0 72 | brass and driftwood found on the shore, because the supply ship would not come again until spring.
+    @ 0:201-252 1:0-46 « brass and driftwood found on the shore, because the / supply ship would not come again until spring. »
+P 1 33 | one The crates are now in the harbour museum.
+    @ 0:253-296 « 1 The crates are now in the harbour museum. »
+P 2 47 | two Letter from the keeper to the board, eighteen seventy-three.
+    @ 0:297-341 « 2 Letter from the keeper to the board, 1873. »
+P 3 23 | In April the light shone again.
+    @ 1:47-78 « In April the light shone again. »

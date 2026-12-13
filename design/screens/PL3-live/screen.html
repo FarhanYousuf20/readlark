@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>PL3 Speed sheet</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.page{margin:92px 16px 0;background:#FFFEFB;color:#1C1A17;border-radius:4px;padding:22px;font-size:11.5px;line-height:17px;height:420px;overflow:hidden}
+[data-theme="dark"] .page{background:#E9E3D7}
+.page .hl{background:#FFD5CC;box-shadow:inset 0 -2px 0 #C2412D;color:#1C1A17}
+[data-theme="dark"] .page .hl{background:#F7B9A9}
+.preset{height:48px;min-width:56px;border-radius:24px;border:0;background:none;box-shadow:inset 0 0 0 1px var(--outline);color:var(--ink);font:inherit;font-size:15px;font-weight:600}
+.preset[aria-pressed="true"]{background:var(--primary);color:var(--on-primary);box-shadow:none}
+.ticks{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-muted);margin-top:-4px}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="page" aria-hidden="true">
+    <p style="margin:0 0 9px">By the time the river froze, the town had stopped asking where the sound came from. It was simply there, under the wind and the dogs and the church bell.</p>
+    <p style="margin:0">Ada climbed the ridge on the third morning of the cold. <span class="hl">The engine did not roar; it hummed, and the hum carried the whole valley.</span> She had expected smoke, or a wheel, or a door in the hill.</p>
+  </div>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="speed-title">
+    <div class="handle" aria-hidden="true"></div>
+    <div style="display:flex;align-items:baseline;justify-content:space-between">
+      <h2 id="speed-title" class="t-title" style="margin:0">Speed</h2>
+      <span class="t-display" aria-live="polite">1.2x</span>
+    </div>
+
+    <div class="slider" style="margin-top:12px" role="slider" aria-label="Speed" aria-valuemin="0.5" aria-valuemax="3" aria-valuenow="1.2" aria-valuetext="1.2 times, live">
+      <div class="track"></div>
+      <div class="fill" style="width:28%"></div>
+      <div class="live" style="left:36%" aria-hidden="true"></div>
+      <div class="thumb" style="left:28%"></div>
+    </div>
+    <div class="ticks" aria-hidden="true"><span>0.5x</span><span>1x</span><span>1.5x</span><span>2x</span><span>2.5x</span><span>3x</span></div>
+
+    <div class="banner" style="margin-top:16px">
+      <span class="tag tag-live" style="flex:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Live</span>
+      <p class="t-caption" style="margin:0">With the Natural voice, this phone keeps up to <b>1.4x</b> live. Faster than that, audio is prepared ahead and may pause briefly between sentences.</p>
+    </div>
+
+    <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap" role="group" aria-label="Quick speeds">
+      <button class="preset" type="button" aria-pressed="false">0.8</button>
+      <button class="preset" type="button" aria-pressed="false">1.0</button>
+      <button class="preset" type="button" aria-pressed="true">1.2</button>
+      <button class="preset" type="button" aria-pressed="false">1.4</button>
+      <button class="preset" type="button" aria-pressed="false">1.8</button>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px">
+      <button class="btn btn-text" type="button">Use for all books</button>
+      <button class="btn btn-primary" type="button">Done</button>
+    </div>
+    <div class="inset-bottom"></div>
+  </section>
+</main>
+</body>
+</html>

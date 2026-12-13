@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A4 §2: HTTPS only, and only to the model mirrors. The system's DownloadManager applies this
+     app's policy to the voice download. Keep app/src/debug/res/xml/ in step. -->
+<network-security-config>
+    <!-- T-13: the app trusts no certificate except for the model mirrors (§14) and the hosts they
+         redirect to, so no other HTTPS request can succeed from it, the system's DownloadManager
+         included. Integrity is still the SHA-256 check, not the certificate. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors />
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">huggingface.co</domain>
+        <domain includeSubdomains="true">hf.co</domain>
+        <domain includeSubdomains="false">github.com</domain>
+        <domain includeSubdomains="true">githubusercontent.com</domain>
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

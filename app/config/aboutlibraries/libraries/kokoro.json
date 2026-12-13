@@ -1,0 +1,9 @@
+{
+  "uniqueId": "hexgrad:kokoro-82m",
+  "name": "Kokoro-82M",
+  "description": "The natural voice's model, downloaded after install (never in the app).",
+  "website": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

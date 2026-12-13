@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>VO1 Voices</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.voice{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:16px;background:var(--paper-raised);box-shadow:inset 0 0 0 1px var(--rule)}
+.voice.selected{box-shadow:inset 0 0 0 2px var(--ink)}
+.radio{width:24px;height:24px;border-radius:12px;box-shadow:inset 0 0 0 2px var(--outline);flex:none;margin-top:2px;position:relative}
+.radio.on{box-shadow:inset 0 0 0 2px var(--ink)}
+.radio.on::after{content:"";position:absolute;inset:6px;border-radius:6px;background:var(--ink)}
+.h{margin:20px 16px 8px}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="inset-top"></div>
+  <header class="appbar" style="padding-left:4px;gap:4px">
+    <button class="iconbtn" type="button" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+    <h1 class="t-title-lg title" style="margin:0">Voices</h1>
+  </header>
+
+  <p class="t-body muted" style="margin:0 16px">Tested on this phone. Speeds shown are what it can keep up with live.</p>
+
+  <div style="display:flex;flex-direction:column;gap:12px;margin:16px 16px 0" role="radiogroup" aria-label="Reading voice">
+    <div class="voice selected" role="radio" aria-checked="true" tabindex="0">
+      <span class="radio on" aria-hidden="true"></span>
+      <div style="flex:1">
+        <div class="t-title">Natural</div>
+        <div class="t-caption muted">Studio-quality voice · 351 MB · installed</div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+          <span class="tag tag-live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Live up to 1.4x</span>
+          <span class="tag tag-ahead"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Prepares ahead above</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="voice" role="radio" aria-checked="false" tabindex="-1">
+      <span class="radio" aria-hidden="true"></span>
+      <div style="flex:1">
+        <div class="t-title">Natural, lighter</div>
+        <div class="t-caption muted">Faster on older phones · 87 MB</div>
+        <button class="btn btn-outline" type="button" style="height:40px;margin-top:12px;padding:0 16px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</button>
+      </div>
+    </div>
+
+    <div class="voice" role="radio" aria-checked="false" tabindex="-1">
+      <span class="radio" aria-hidden="true"></span>
+      <div style="flex:1">
+        <div class="t-title">Phone voice</div>
+        <div class="t-caption muted">Your phone's built-in voice · always available</div>
+        <div style="margin-top:10px"><span class="tag tag-live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Live at any speed</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="banner" style="margin:16px 16px 0">
+    <svg class="ico" viewBox="0 0 24 24" style="flex:none;color:var(--info)" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+    <p class="t-caption" style="margin:0"><b>Prepares ahead</b> means the app makes audio before you reach it. Playback never cuts a word, but it may wait a moment at a sentence end.</p>
+  </div>
+  <div style="flex:1"></div>
+  <div style="padding:0 16px 16px;display:flex;justify-content:space-between;align-items:center">
+    <span class="t-caption muted">Voice files use 351 MB</span>
+    <button class="btn btn-text" type="button">Test again</button>
+  </div>
+  <div class="inset-bottom"></div>
+</main>
+</body>
+</html>

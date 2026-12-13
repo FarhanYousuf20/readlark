@@ -1,0 +1,9 @@
+{
+  "uniqueId": "phonon:phonon-31m",
+  "name": "Phonon",
+  "description": "The lighter natural voice's model, downloaded after install (never in the app).",
+  "website": "https://ai.google.dev/edge/mediapipe",
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

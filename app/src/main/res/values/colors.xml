@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Window background before Compose draws: tokens.json `paper` (light). Checked by ThemeTokensTest. -->
+<resources>
+    <color name="paper">#F3F6F6</color>
+    <!-- Launcher icon: `deep` and `coral` (light values), the same in both themes. ThemeTokensTest checks them. -->
+    <color name="launcher_background">#0E3B41</color>
+    <color name="launcher_foreground">#FF6B57</color>
+</resources>

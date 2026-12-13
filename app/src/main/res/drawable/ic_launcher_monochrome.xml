@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon layer: Android tints it; only the shape counts. Five rounded bars (the welcome waveform, simplified), inside the 66 dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,48A3,3 0,0 1,36,48L36,60A3,3 0,0 1,30,60ZM40.5,41A3,3 0,0 1,46.5,41L46.5,67A3,3 0,0 1,40.5,67ZM51,35A3,3 0,0 1,57,35L57,73A3,3 0,0 1,51,73ZM61.5,41A3,3 0,0 1,67.5,41L67.5,67A3,3 0,0 1,61.5,67ZM72,48A3,3 0,0 1,78,48L78,60A3,3 0,0 1,72,60Z" />
+</vector>

@@ -1,0 +1,47 @@
+# Build
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
+*service-account*.json
+google-services.json
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Test output
+**/screenshots/compare/
+testdata/private/
+
+# P0-11 device spike: throwaway, kept out of git (decided 3 Dec 2026)
+spike/
+
+# Play Asset Delivery packs (P5-03): the models are staged here at build time, never committed
+kokoro_pack/src/main/assets/
+phonon_pack/src/main/assets/
+
+# Kept private when the repository goes public (owner, 12 Dec 2026)
+CLAUDE.md
+.claude/
+audit_by_antigravity/
+
+# P6-05: release artifacts (scripts/build-release.sh)
+dist/

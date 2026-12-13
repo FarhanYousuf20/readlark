@@ -1,0 +1,25 @@
+# detekt settings for every module, on top of detekt's defaults (buildUponDefaultConfig).
+naming:
+  FunctionNaming:
+    # Composable functions are PascalCase by convention.
+    ignoreAnnotated: ['Composable']
+    # Test names may be sentences in backticks (detekt's default test folders plus Android's per-variant ones).
+    excludes: ['**/test/**', '**/testDebug/**', '**/testRelease/**', '**/androidTest/**']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    # detekt's default test folders, plus Android's per-variant ones (testDebug, testRelease).
+    excludes: ['**/test/**', '**/testDebug/**', '**/testRelease/**', '**/androidTest/**', '**/*.kts']
+  UnusedPrivateMember:
+    # Compose previews are used by the IDE and the screenshot tooling, never called from code.
+    ignoreAnnotated: ['Preview', 'ScreenPreviews']
+complexity:
+  LongParameterList:
+    # A component takes a modifier and several optional settings by Compose convention.
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    # One test function per case is the point of a test class.
+    excludes: ['**/test/**', '**/testDebug/**', '**/testRelease/**', '**/androidTest/**']

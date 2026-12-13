@@ -1,0 +1,2 @@
+# Every report goes through a template, so a bug always asks for the phone, Android and voice (L2).
+blank_issues_enabled: false

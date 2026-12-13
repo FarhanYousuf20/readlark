@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "kokoro-82m-v1",
+      "engine": "mediapipe",
+      "displayName": "Natural voice",
+      "fileName": "kokoro_int8_gpu_fp16.litertlm",
+      "bytes": 294750530,
+      "sha256": "1ef178b127ec48c737daf17eabb4cea5f6b3ffbc510aced270fe5c267bbeac52",
+      "licence": "Apache-2.0",
+      "voices": ["af_heart"],
+      "minRamMb": 3072,
+      "abis": ["arm64-v8a"],
+      "mirrors": [
+        "https://huggingface.co/litert-community/Kokoro-82M/resolve/bf1c2405642aa310bd210205c22d3ae1abc253fb/kokoro_int8_gpu_fp16.litertlm"
+      ],
+      "playAssetPack": "kokoro_pack"
+    },
+    {
+      "id": "phonon-31m-v1",
+      "engine": "mediapipe",
+      "displayName": "Natural voice (lighter)",
+      "fileName": "phonon_int8.litertlm",
+      "bytes": 87205888,
+      "sha256": "b33a9a0d65acec36762db38a2bff6d899f4aab34b196bb56d89fab5665eabebe",
+      "licence": "Apache-2.0",
+      "voices": [],
+      "minRamMb": 3072,
+      "abis": ["arm64-v8a"],
+      "mirrors": [
+        "https://huggingface.co/litert-community/phonon-31m-en/resolve/63a6170895a34600560f80dce4c70f7c90e32956/phonon_int8.litertlm"
+      ],
+      "playAssetPack": "phonon_pack"
+    }
+  ]
+}

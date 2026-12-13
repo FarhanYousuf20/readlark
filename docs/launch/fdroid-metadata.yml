@@ -1,0 +1,68 @@
+# DRAFT of Readlark's F-Droid recipe (P6-05), for a merge request to fdroiddata as
+# metadata/com.appsforlife.readlark.yml. The repository is github.com/FarhanYousuf20/readlark. Fill in:
+#   <cert-sha256>  the release certificate's SHA-256, lowercase hex without colons (P0-04)
+# The application id com.appsforlife.readlark is final (owner, 13 Dec 2026).
+#
+# Reproducible builds: F-Droid builds each APK from the tag, compares it with the signed APK on our
+# GitHub release, and, if they match byte for byte apart from the signature, ships ours with our
+# signature (ARCHITECTURE §15). scripts/check-reproducible.sh checks the same locally.
+# Open risks (ARCHITECTURE §15, A8): MediaPipe's prebuilt native code, and voice downloads from Hugging
+# Face (a possible anti-feature label). Ask on the F-Droid forum before submitting.
+
+Categories:
+  - Reading
+License: GPL-3.0-or-later
+SourceCode: https://github.com/FarhanYousuf20/readlark
+IssueTracker: https://github.com/FarhanYousuf20/readlark/issues
+Changelog: https://github.com/FarhanYousuf20/readlark/releases
+Donate: https://github.com/sponsors/FarhanYousuf20
+
+AutoName: Readlark
+
+RepoType: git
+Repo: https://github.com/FarhanYousuf20/readlark.git
+
+# One build per ABI, as versionCode = base x 10 + index (VersionScheme, U34). Shown for 0.1.0.
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1001
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - foss
+    output: build/outputs/apk/foss/release/app-foss-armeabi-v7a-release-unsigned.apk
+    binary: https://github.com/FarhanYousuf20/readlark/releases/download/v%v/readlark-%v-armeabi-v7a.apk
+
+  - versionName: 0.1.0
+    versionCode: 1002
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - foss
+    output: build/outputs/apk/foss/release/app-foss-arm64-v8a-release-unsigned.apk
+    binary: https://github.com/FarhanYousuf20/readlark/releases/download/v%v/readlark-%v-arm64-v8a.apk
+
+  - versionName: 0.1.0
+    versionCode: 1003
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - foss
+    output: build/outputs/apk/foss/release/app-foss-x86-release-unsigned.apk
+    binary: https://github.com/FarhanYousuf20/readlark/releases/download/v%v/readlark-%v-x86.apk
+
+  - versionName: 0.1.0
+    versionCode: 1004
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - foss
+    output: build/outputs/apk/foss/release/app-foss-x86_64-release-unsigned.apk
+    binary: https://github.com/FarhanYousuf20/readlark/releases/download/v%v/readlark-%v-x86_64.apk
+
+AllowedAPKSigningKeys: <cert-sha256>
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1004

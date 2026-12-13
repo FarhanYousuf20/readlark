@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "83bd460058e491ce60d28e31466fccf5",
+    "entities": [
+      {
+        "tableName": "extracted_page",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`docSha` TEXT NOT NULL, `pipelineVersion` INTEGER NOT NULL, `page` INTEGER NOT NULL, `status` TEXT NOT NULL, `text` TEXT NOT NULL, `lineGeometry` BLOB, PRIMARY KEY(`docSha`, `pipelineVersion`, `page`))",
+        "fields": [
+          {
+            "fieldPath": "docSha",
+            "columnName": "docSha",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pipelineVersion",
+            "columnName": "pipelineVersion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "page",
+            "columnName": "page",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "text",
+            "columnName": "text",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lineGeometry",
+            "columnName": "lineGeometry",
+            "affinity": "BLOB"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "docSha",
+            "pipelineVersion",
+            "page"
+          ]
+        }
+      },
+      {
+        "tableName": "speech_unit",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`docSha` TEXT NOT NULL, `pipelineVersion` INTEGER NOT NULL, `unitIndex` INTEGER NOT NULL, `text` TEXT NOT NULL, `anchorsJson` TEXT NOT NULL, `paragraphId` INTEGER NOT NULL, `chapterIndex` INTEGER NOT NULL, `pauseAfter` TEXT NOT NULL, `estPhonemes` INTEGER NOT NULL, PRIMARY KEY(`docSha`, `pipelineVersion`, `unitIndex`))",
+        "fields": [
+          {
+            "fieldPath": "docSha",
+            "columnName": "docSha",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pipelineVersion",
+            "columnName": "pipelineVersion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "unitIndex",
+            "columnName": "unitIndex",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "text",
+            "columnName": "text",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "anchorsJson",
+            "columnName": "anchorsJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "paragraphId",
+            "columnName": "paragraphId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chapterIndex",
+            "columnName": "chapterIndex",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pauseAfter",
+            "columnName": "pauseAfter",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "estPhonemes",
+            "columnName": "estPhonemes",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "docSha",
+            "pipelineVersion",
+            "unitIndex"
+          ]
+        }
+      },
+      {
+        "tableName": "chapter",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`docSha` TEXT NOT NULL, `pipelineVersion` INTEGER NOT NULL, `chapterIndex` INTEGER NOT NULL, `title` TEXT NOT NULL, `firstUnit` INTEGER NOT NULL, `lastUnit` INTEGER NOT NULL, `source` TEXT NOT NULL, PRIMARY KEY(`docSha`, `pipelineVersion`, `chapterIndex`))",
+        "fields": [
+          {
+            "fieldPath": "docSha",
+            "columnName": "docSha",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pipelineVersion",
+            "columnName": "pipelineVersion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chapterIndex",
+            "columnName": "chapterIndex",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "firstUnit",
+            "columnName": "firstUnit",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastUnit",
+            "columnName": "lastUnit",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "source",
+            "columnName": "source",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "docSha",
+            "pipelineVersion",
+            "chapterIndex"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '83bd460058e491ce60d28e31466fccf5')"
+    ]
+  }
+}

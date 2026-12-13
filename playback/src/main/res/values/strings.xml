@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy shown by Android's media surfaces (SY1 to SY3, F03). -->
+<resources>
+    <!-- A chapter without a PDF outline: a 10-page part (U4 PL5). -->
+    <string name="playback_chapter_pages">Pages %1$d–%2$d</string>
+    <!-- F03 "Hide title on lock screen": the artist line instead of the chapter. -->
+    <string name="playback_listening">Listening</string>
+    <!-- SY1 preparing state. -->
+    <string name="playback_preparing">Preparing audio</string>
+    <string name="playback_back_30">Back 30 seconds</string>
+    <string name="playback_forward_30">Forward 30 seconds</string>
+    <string name="playback_previous_sentence">Previous sentence</string>
+    <string name="playback_next_sentence">Next sentence</string>
+</resources>

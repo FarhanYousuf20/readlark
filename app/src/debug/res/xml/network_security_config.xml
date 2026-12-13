@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds: the release policy (app/src/main/res/xml/, keep in step), plus plain HTTP to the
+     device tests' local model mirror on the phone itself (A5 AT-03, F05-AT03 to AT05). -->
+<network-security-config>
+    <!-- T-13: the app trusts no certificate except for the model mirrors (§14) and the hosts they
+         redirect to, so no other HTTPS request can succeed from it, the system's DownloadManager
+         included. Integrity is still the SHA-256 check, not the certificate. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors />
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">huggingface.co</domain>
+        <domain includeSubdomains="true">hf.co</domain>
+        <domain includeSubdomains="false">github.com</domain>
+        <domain includeSubdomains="true">githubusercontent.com</domain>
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>

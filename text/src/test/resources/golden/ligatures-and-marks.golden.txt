@@ -1,0 +1,6 @@
+# pipelineVersion 3
+# pages 0:OK
+S 0 92 | The final flight of the gulls was "beautiful", he wrote... The room is twenty meters squared and the tank holds three meters cubed.
+    @ 0:0-98 « The ﬁnal ﬂight of the gulls¹ was “beautiful”, he wrote… The room is 20 m² and the⏎tank holds 3 m³. »
+P 0 78 | The keeper's notes were carefully kept in a sealed box, safe from the damp sea air, on a shelf above the stove.
+    @ 0:99-211 « The keeper’s notes were care­fully kept in a sealed box, safe from the⏎damp sea air, on a shelf above the stove. »

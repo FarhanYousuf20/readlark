@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>SY1 Media notification</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}
+.li{display:flex;gap:16px;align-items:center;min-height:56px;padding:8px 16px}
+.li .grow{flex:1;min-width:0}
+.sec{margin:20px 16px 4px;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.4px;color:var(--primary)}
+.card{background:var(--paper-raised);border-radius:20px;box-shadow:0 0 0 1px var(--rule)}
+.dialog{position:absolute;left:24px;right:24px;background:var(--paper-raised);border-radius:28px;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+[data-theme="dark"] .dialog{box-shadow:0 0 0 1px var(--rule)}
+.skel{background:var(--paper-sunken);border-radius:8px}
+.field{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--outline);padding:12px 16px}
+.field.focus{box-shadow:inset 0 0 0 2px var(--primary)}
+.field.err{box-shadow:inset 0 0 0 2px var(--danger)}
+.seg2{display:flex;border-radius:16px;box-shadow:inset 0 0 0 1px var(--outline);overflow:hidden}
+.seg2 button{flex:1;height:48px;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:700}
+.seg2 button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+.danger{color:var(--danger)}
+.arc{position:absolute;inset:-4px;width:80px;height:80px;stroke:var(--on-deep);fill:none;stroke-width:1.6}
+.sys{font-family:Roboto,system-ui,sans-serif}
+.shade{background:#DDE3EA;color:#1F1F1F}
+.other{background:rgba(255,255,255,.6)}
+[data-theme="dark"] .other{background:rgba(255,255,255,.08)}
+[data-theme="dark"] .shade{background:#1B1F23;color:#E3E3E3}
+.mcard{border-radius:24px;overflow:hidden;position:relative;color:#fff;background:#0E3B41}
+.mbtn{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;color:#fff}
+.mbtn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mplay{width:56px;height:56px;border-radius:18px;background:#FF6B57;color:#0B2125;display:grid;place-items:center}
+.mplay svg{width:28px;height:28px;fill:currentColor}
+.note{margin:12px 16px;padding:10px 12px;border-radius:12px;border:1px dashed var(--outline);font-size:12.5px;line-height:17px;color:var(--ink)}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="shade sys" style="flex:1;display:flex;flex-direction:column">
+    <div style="height:24px"></div>
+    <div style="padding:8px 20px;font-size:40px;font-weight:300">12:41</div>
+    <div style="padding:0 20px 12px;font-size:14px">Tue, 2 Dec</div>
+    <div style="padding:0 12px"><div class="mcard sys" style="padding:16px">
+      <div style="display:flex;gap:12px;align-items:center"><div style="width:40px;height:40px;border-radius:10px;background:#FF6B57;color:#0B2125;display:grid;place-items:center;font-weight:800">Q</div><div style="flex:1;min-width:0"><div style="font-size:15px;font-weight:500">The Quiet Engine</div><div style="font-size:13px;opacity:.85">Chapter 4 · Readlark</div></div></div>
+      <div style="height:4px;border-radius:2px;background:rgba(255,255,255,.3);margin:16px 0 4px"><i style="display:block;width:39%;height:100%;border-radius:2px;background:#fff"></i></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;opacity:.85"><span>12:04</span><span>31:14</span></div>
+      <div style="display:flex;justify-content:space-around;align-items:center;margin-top:8px">
+        <span class="mbtn" aria-label="Back 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><span class="mbtn" aria-label="Previous sentence"><svg viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5 9 12l10 7z"/></svg></span><span class="mplay" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></span><span class="mbtn" aria-label="Next sentence"><svg viewBox="0 0 24 24"><path d="M18 5v14"/><path d="M5 5l10 7-10 7z"/></svg></span><span class="mbtn" aria-label="Speed"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      </div>
+    </div></div>
+    <div style="margin:12px 12px 0;padding:14px 16px;border-radius:24px;font-size:14px" class="sys other">Messages · 2 new</div>
+    <div style="flex:1"></div>
+  </div>
+  <p class="note">Drawn by Android from our MediaSession. We set: title, chapter, artwork (letter cover), actions back 30 s, previous sentence, play/pause, next sentence, speed. Colours come from the artwork.</p>
+</main>
+</body>
+</html>

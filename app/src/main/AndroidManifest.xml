@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- The voice download only (A6): DownloadManager refuses an app without it. Hosts: network_security_config. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- WorkManager asks for this to reschedule after a reboot; that receiver is removed below. -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED"
+        tools:node="remove" />
+
+    <application
+        android:name=".ReadlarkApp"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Readlark">
+        <!-- WorkManager starts on first use with ReadlarkApp's worker factory (P4-03), not at app start:
+             androidx.pdf's isolated process also creates the app and must not open its database. -->
+        <!-- F10 Share diagnostics: serves only cacheDir/share/ (res/xml/share_paths.xml), never
+             exported; the share sheet's target gets a one-off read grant for the one file. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/share_paths" />
+        </provider>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"
+                tools:node="remove" />
+        </provider>
+        <!-- P4-03b, A5 T-01: PdfBox reads PDF text here on phones without platform text support.
+             Isolated: no access to the app's files or network; the PDF arrives as a descriptor. -->
+        <service
+            android:name=".data.extract.pdfbox.PdfBoxTextService"
+            android:exported="false"
+            android:isolatedProcess="true"
+            android:process=":pdf" />
+        <!-- A5 AT-04: only the launcher, the share target and the media service are exported.
+             WorkManager's job service is bound by the system only, which needs no export; its
+             adb diagnostics receiver, reboot rescheduling (pending work resumes at the next app
+             start instead) and foreground service (unused: no expedited work) are left out. -->
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:exported="false"
+            tools:replace="android:exported" />
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            tools:node="remove" />
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            tools:node="remove" />
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            tools:node="remove" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Readlark"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- SY4 share target (P2-02; A5 surface 3). Finishes at once and hands over to MainActivity.
+             Send accepts any application/* so a .docx gets E-IMP-01 rather than no Readlark in the
+             sheet (F01-AT07); Open with is offered only for PDFs. Images, audio and video never.
+             No task affinity: it must never root the app's task, or a second share with NEW_TASK
+             only brings that task forward and is lost (found by ShareE2eTest). -->
+        <activity
+            android:name=".ShareTargetActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/*" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

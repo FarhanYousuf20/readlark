@@ -1,0 +1,9 @@
+{
+  "uniqueId": "manrope:manrope",
+  "name": "Manrope",
+  "description": "The app's typeface. Copyright 2018 The Manrope Project Authors.",
+  "website": "https://github.com/googlefonts/manrope",
+  "licenses": [
+    "OFL-1.1"
+  ]
+}

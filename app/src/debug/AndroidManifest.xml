@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: the demo menu (P1-08). The release dex scan checks none of it ships. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".debug.menu.DebugMenuActivity"
+            android:exported="true"
+            android:label="@string/debug_menu_launcher"
+            android:taskAffinity="com.publicshare.readlark.debugmenu"
+            android:theme="@style/Theme.Readlark">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

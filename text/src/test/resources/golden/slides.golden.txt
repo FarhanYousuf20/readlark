@@ -1,0 +1,26 @@
+# pipelineVersion 3
+# pages 0:OK 1:OK 2:OK 3:OK
+P 0 18 | Why lighthouses matter
+    @ 0:0-22 « Why lighthouses matter »
+P 1 18 | First point on slide one.
+    @ 0:25-48 « First point on slide 1. »
+S 2 24 | A second point, with more detail.
+    @ 0:51-84 « A second point, with more detail. »
+P 2 14 | How the lens works
+    @ 1:0-18 « How the lens works »
+P 3 18 | First point on slide two.
+    @ 1:21-44 « First point on slide 2. »
+S 4 24 | A second point, with more detail.
+    @ 1:47-80 « A second point, with more detail. »
+P 4 10 | What we found
+    @ 2:0-13 « What we found »
+P 5 20 | First point on slide three.
+    @ 2:16-39 « First point on slide 3. »
+S 6 24 | A second point, with more detail.
+    @ 2:42-75 « A second point, with more detail. »
+P 6 9 | Next steps
+    @ 3:0-10 « Next steps »
+P 7 19 | First point on slide four.
+    @ 3:13-36 « First point on slide 4. »
+P 8 24 | A second point, with more detail.
+    @ 3:39-72 « A second point, with more detail. »

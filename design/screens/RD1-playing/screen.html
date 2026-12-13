@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>RD1 Reader, page view</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.seg{display:flex;height:40px;border-radius:20px;box-shadow:inset 0 0 0 1px var(--outline);overflow:hidden}
+.seg button{border:0;background:none;color:var(--ink);padding:0;display:grid;place-items:center;width:48px}
+.seg button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+.seg svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8}
+.page{margin:4px 16px 0;background:#FFFEFB;color:#1C1A17;border-radius:4px;box-shadow:0 0 0 1px var(--rule),0 2px 8px rgba(0,0,0,.12);padding:22px 22px 18px;font-size:11.5px;line-height:17px;flex:1;overflow:hidden}
+[data-theme="dark"] .page{background:#E9E3D7}
+.page .hl{background:#FFD5CC;box-shadow:inset 0 -2px 0 #C2412D;color:#1C1A17}
+[data-theme="dark"] .page .hl{background:#F7B9A9}
+.ctrl{width:56px;height:56px;border-radius:28px;border:0;background:none;color:var(--ink);display:grid;place-items:center;position:relative}
+.ctrl svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ctrl small{position:absolute;font-size:9.5px;font-weight:700;top:21px}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="inset-top"></div>
+  <header class="appbar" style="padding-left:4px;gap:0">
+    <button class="iconbtn" type="button" aria-label="Back to library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+    <div class="title" style="min-width:0;padding-right:8px">
+      <h1 class="t-label" style="margin:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">The Quiet Engine</h1>
+      <div class="t-caption muted">Chapter 4 · Page 128</div>
+    </div>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" aria-pressed="true" aria-label="Page view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></button>
+      <button type="button" aria-pressed="false" aria-label="Text view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h12M4 18h9"/></svg></button>
+    </div>
+    <button class="iconbtn" type="button" aria-label="More options"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg></button>
+  </header>
+
+  <article class="page" aria-label="Page 128">
+    <p style="margin:0 0 8px;font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:#6B6457">The Quiet Engine</p>
+    <p style="margin:0 0 9px">By the time the river froze, the town had stopped asking where the sound came from. It was simply there, under the wind and the dogs and the church bell, a floor that every other noise stood on.</p>
+    <p style="margin:0 0 9px">Ada climbed the ridge on the third morning of the cold. <span class="hl" aria-current="true">The engine did not roar; it hummed, and the hum carried the whole valley.</span> She had expected smoke, or a wheel, or a door in the hill. There was only the sound, and the frost on the grass lying flat in one direction, as if combed.</p>
+    <p style="margin:0 0 9px">She knelt and put her palm to the ground. Warm. Not warm like a hearth, warm like a sleeping animal, a slow warmth that came and went.</p>
+    <p style="margin:0">Behind her, the town began its day without her: shutters, a cart, someone calling a name she did not catch.</p>
+    <p style="margin:12px 0 0;text-align:center;font-size:10px;color:#6B6457">128</p>
+  </article>
+
+  <section class="player-card" aria-label="Player" style="flex:none;padding:12px 16px 0">
+    <div class="slider" style="height:28px" role="slider" aria-label="Position in chapter" aria-valuetext="Chapter 4, 12 of 31 minutes">
+      <div class="track" style="top:12px"></div><div class="fill" style="top:12px;width:39%"></div><div class="thumb" style="top:6px;left:39%;width:16px;height:16px;margin-left:-8px"></div>
+    </div>
+    <div class="t-caption muted" style="display:flex;justify-content:space-between;margin-top:-2px"><span>12:04</span><span>Chapter 4 of 18</span><span>−19:10</span></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
+      <button class="ctrl" type="button" aria-label="Previous sentence"><svg viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5 9 12l10 7z"/></svg></button>
+      <button class="ctrl" type="button" aria-label="Back 30 seconds"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5"/><path d="M3.5 3.5v5h5"/></svg><small>30</small></button>
+      <button class="play" type="button" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+      <button class="ctrl" type="button" aria-label="Forward 30 seconds"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1l2.6 2.6"/><path d="M20.5 3.5v5h-5"/></svg><small>30</small></button>
+      <button class="ctrl" type="button" aria-label="Next sentence"><svg viewBox="0 0 24 24"><path d="M18 5v14"/><path d="M5 5l10 7-10 7z"/></svg></button>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:center;margin:8px 0 12px">
+      <button class="chip" type="button" aria-label="Speed 1.2 times. Change speed">1.2x</button>
+      <button class="chip" type="button" aria-label="Voice: Natural. Change voice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>Natural</button>
+      <button class="chip" type="button" aria-label="Sleep timer, 30 minutes left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>30:00</button>
+      <button class="chip" type="button" aria-label="Chapters" style="width:44px;padding:0;justify-content:center"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></button>
+    </div>
+  </section>
+  <div class="inset-bottom"></div>
+</main>
+</body>
+</html>

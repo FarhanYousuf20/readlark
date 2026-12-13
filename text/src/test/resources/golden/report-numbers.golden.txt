@@ -1,0 +1,20 @@
+# pipelineVersion 3
+# pages 0:OK
+P 0 11 | Annual Report
+    @ 0:0-13 « Annual Report »
+S 1 72 | Revenue rose twelve point five percent to four point two million dollars in twenty twenty-three,
+    @ 0:14-57 « Revenue rose 12.5% to $4.2 million in 2023, »
+P 1 61 | up from three million eight hundred fifty thousand dollars in twenty twenty-two.
+    @ 0:58-85 « up from $3,850,000 in 2022. »
+P 2 69 | The meeting is at three thirty on January five in room number seven, on the twenty-first floor.
+    @ 0:86-152 « The meeting is at 3:30 on Jan. 5 in room No. 7, on the 21st floor. »
+S 3 90 | Temperatures reached thirty-eight degrees Celsius and the tower is fifty-two meters tall; the lamp weighs one kilogram.
+    @ 0:153-228 « Temperatures reached 38°C and the tower is 52 m tall; the lamp weighs 1 kg. »
+S 3 30 | See Figure three and pages ten to twelve.
+    @ 0:229-254 « See Fig. 3 and pp. 10–12. »
+S 3 58 | Costs fell by minus four points, to zero dollars and ninety-nine cents per hour.
+    @ 0:255-298 « Costs fell by -4 points, to $0.99 per hour. »
+S 3 64 | Visitors: one million two hundred four thousand three hundred seventy-seven in total.
+    @ 0:299-328 « Visitors: 1,204,377 in total. »
+P 3 52 | Professor Adams said the nineteen hundreds were the busiest decade.
+    @ 0:329-380 « Prof. Adams said the 1900s were the busiest decade. »

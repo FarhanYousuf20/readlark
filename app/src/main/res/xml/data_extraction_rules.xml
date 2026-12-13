@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- I9 (ARCHITECTURE §13, A3): only the library database and the settings are backed up or moved
+     to a new phone. With <include>, everything not listed is left out: PDFs, segments, models,
+     extract.db and segindex.db live in noBackupFilesDir and never leave the phone.
+     "Keep library out of backups" moves library.db to noBackupFilesDir/db/ (P4-13), so then only
+     the settings match. Keep this file and backup_rules.xml in step (BackupRulesTest). -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="library.db" />
+        <include domain="database" path="library.db-wal" />
+        <include domain="database" path="library.db-shm" />
+        <include domain="file" path="datastore/" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="library.db" />
+        <include domain="database" path="library.db-wal" />
+        <include domain="database" path="library.db-shm" />
+        <include domain="file" path="datastore/" />
+    </device-transfer>
+</data-extraction-rules>

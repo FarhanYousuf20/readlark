@@ -1,0 +1,13 @@
+# P5-06, L2: feature requests. Readlark stays free with no accounts, ads or tracking, so requests for
+# those are closed with a link to the decision log.
+name: An idea
+description: Something Readlark could do better for listening.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: What you were trying to do, and what got in the way.
+    validations:
+      required: true

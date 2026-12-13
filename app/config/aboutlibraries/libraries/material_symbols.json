@@ -1,0 +1,9 @@
+{
+  "uniqueId": "google:material-symbols",
+  "name": "Material Symbols Rounded",
+  "description": "The app's icons.",
+  "website": "https://fonts.google.com/icons",
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

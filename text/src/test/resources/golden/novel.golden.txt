@@ -1,0 +1,38 @@
+# pipelineVersion 3
+# pages 0:OK 1:OK 2:OK 3:OK 4:OK 5:OK
+P 0 9 | CHAPTER ONE
+    @ 0:0-11 « CHAPTER ONE »
+S 1 48 | The lamp was lit at dusk, as it had been every night for forty years.
+    @ 0:12-81 « The lamp was lit at dusk, as it had been every night for forty years. »
+S 1 29 | Doctor Hale climbed the stairs slowly.
+    @ 0:82-117 « Dr. Hale⏎climbed the stairs slowly. »
+S 1 10 | "Stop!" she said.
+    @ 0:118-135 « “Stop!” she said. »
+P 1 27 | The keeper did not stop; he never did.
+    @ 0:136-174 « The keeper did not stop; he never did. »
+S 2 17 | He waited... Then he left.
+    @ 0:175-201 « He waited... Then he left. »
+P 2 96 | J. R. Hale, her brother, had served in the U.S. Navy for twelve years before he came home to the island and took the keys from their father.
+    @ 0:202-338 « J. R. Hale, her brother, had served in the U.S. Navy⏎for 12 years before he came home to the island and took the keys from their father. »
+S 3 76 | Every evening the keeper wound the clockwork, trimmed the wick and wiped the great lens until it shone.
+    @ 1:12-115 « Every evening the keeper wound the clockwork, trimmed the wick and wiped the⏎great lens until it shone. »
+P 3 53 | The ships passed far out, small and silent, and none of them ever stopped.
+    @ 1:116-190 « The ships passed far out, small and silent, and none of⏎them ever stopped. »
+S 4 27 | "Is it always this quiet?" asked the boy.
+    @ 1:191-232 « “Is it always this quiet?” asked the boy. »
+P 4 27 | "Always," said the keeper, and he smiled.
+    @ 1:233-274 « “Always,” said the keeper, and he⏎smiled. »
+S 5 45 | In the winter of the storm the light failed for the first time.
+    @ 2:19-82 « In the winter of the storm the light failed for the first time. »
+P 5 62 | The keeper climbed with a candle and found the mechanism jammed with salt and sand.
+    @ 2:83-166 « The keeper⏎climbed with a candle and found the mechanism jammed with salt and sand. »
+S 6 72 | Nobody on the island had ever written down the information the keepers passed from father to son,
+    @ 2:167-220 3:14-59 « Nobody on the island had ever written down the infor- / mation the keepers passed from father to son, »
+P 6 78 | so he wrote it all down that night, by candle, in a notebook that still sits in the museum in the harbour town.
+    @ 3:60-171 « so he wrote it all down that night, by⏎candle, in a notebook that still sits in the museum in the harbour town. »
+P 7 67 | It was a self-aware book, the curator says, written by a man who knew he was the last of his kind.
+    @ 3:172-186 4:19-103 « It was a self- / aware book, the curator says, written by a man who knew he was the last of his kind. »
+S 8 63 | The light was automated in nineteen eighty-four, and the keeper moved to the mainland.
+    @ 4:104-174 « The light was automated in 1984, and the keeper moved to the mainland. »
+P 8 14 | He never went back.
+    @ 5:14-33 « He never went back. »

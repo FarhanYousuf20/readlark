@@ -1,0 +1,8 @@
+# Extra detekt rules for :text only: invariant I10, no default-locale APIs (ARCHITECTURE §4).
+readlark:
+  active: true
+  DefaultLocaleApi:
+    active: true
+potential-bugs:
+  ImplicitDefaultLocale:
+    active: true

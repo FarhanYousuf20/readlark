@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plays "another app" that shares files into Readlark. Test-only; never shipped. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The local model mirror (ModelMirror) listens on 127.0.0.1. This test app's, not Readlark's. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <queries>
+        <package android:name="com.appsforlife.readlark" />
+    </queries>
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.publicshare.readlark.e2e.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/shared_files" />
+        </provider>
+    </application>
+</manifest>

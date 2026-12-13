@@ -1,0 +1,12 @@
+# pipelineVersion 3
+# pages 0:OK
+S 0 90 | Arabic-Indic: chapter three, the year twenty twenty-four, fifty percent off, twelve thirty and three point five kilometers.
+    @ 0:0-66 « Arabic-Indic: chapter ٣, the year ٢٠٢٤, ٥٠% off, ١٢:٣٠ and ٣.٥ km. »
+S 0 28 | Devanagari: page twelve of forty-five.
+    @ 0:67-93 « Devanagari: page १२ of ४५. »
+S 0 23 | Mixed: thirteen and thirty-one.
+    @ 0:94-111 « Mixed: 1٣ and ٣1. »
+S 0 29 | Fullwidth: twelve and three point five.
+    @ 0:112-134 « Fullwidth: １２ and ３.５. »
+P 0 85 | Plain: chapter three, the year twenty twenty-four, fifty percent off, twelve thirty and three point five kilometers.
+    @ 0:135-194 « Plain: chapter 3, the year 2024, 50% off, 12:30 and 3.5 km. »

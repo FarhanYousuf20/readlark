@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>SY4 Share target</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+.chip{white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}
+.li{display:flex;gap:16px;align-items:center;min-height:56px;padding:8px 16px}
+.li .grow{flex:1;min-width:0}
+.sec{margin:20px 16px 4px;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.4px;color:var(--primary)}
+.card{background:var(--paper-raised);border-radius:20px;box-shadow:0 0 0 1px var(--rule)}
+.dialog{position:absolute;left:24px;right:24px;background:var(--paper-raised);border-radius:28px;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+[data-theme="dark"] .dialog{box-shadow:0 0 0 1px var(--rule)}
+.skel{background:var(--paper-sunken);border-radius:8px}
+.field{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--outline);padding:12px 16px}
+.field.focus{box-shadow:inset 0 0 0 2px var(--primary)}
+.field.err{box-shadow:inset 0 0 0 2px var(--danger)}
+.seg2{display:flex;border-radius:16px;box-shadow:inset 0 0 0 1px var(--outline);overflow:hidden}
+.seg2 button{flex:1;height:48px;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:700}
+.seg2 button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+.danger{color:var(--danger)}
+.arc{position:absolute;inset:-4px;width:80px;height:80px;stroke:var(--on-deep);fill:none;stroke-width:1.6}
+.sys{font-family:Roboto,system-ui,sans-serif}
+.shade{background:#DDE3EA;color:#1F1F1F}
+.other{background:rgba(255,255,255,.6)}
+[data-theme="dark"] .other{background:rgba(255,255,255,.08)}
+[data-theme="dark"] .shade{background:#1B1F23;color:#E3E3E3}
+.mcard{border-radius:24px;overflow:hidden;position:relative;color:#fff;background:#0E3B41}
+.mbtn{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;color:#fff}
+.mbtn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mplay{width:56px;height:56px;border-radius:18px;background:#FF6B57;color:#0B2125;display:grid;place-items:center}
+.mplay svg{width:28px;height:28px;fill:currentColor}
+.note{margin:12px 16px;padding:10px 12px;border-radius:12px;border:1px dashed var(--outline);font-size:12.5px;line-height:17px;color:var(--ink)}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div style="flex:1;background:#7A8487"></div>
+  <section class="sys" style="background:#F1F3F4;color:#1F1F1F;border-radius:28px 28px 0 0;padding:16px 16px 24px" aria-label="Android share sheet">
+    <div style="width:32px;height:4px;border-radius:2px;background:#747775;margin:0 auto 16px"></div>
+    <div style="display:flex;gap:12px;align-items:center;margin-bottom:16px"><div style="width:40px;height:48px;border-radius:6px;background:#E8EAED;display:grid;place-items:center;color:#B3261E"><svg class="ico" viewBox="0 0 24 24" style="" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></div><div><div style="font-size:15px">The Quiet Engine.pdf</div><div style="font-size:13px;color:#5F6368">4.2 MB</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 8px;text-align:center;font-size:12px">
+      <div><div style="width:56px;height:56px;border-radius:18px;background:#0E3B41;color:#FF6B57;display:grid;place-items:center;margin:0 auto 6px;box-shadow:0 0 0 3px #FF6B57"><svg class="ico" viewBox="0 0 24 24" style="width:28px;height:28px;stroke-width:2.4" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></div>Readlark</div>
+      <div><div style="width:56px;height:56px;border-radius:18px;background:#E8EAED;margin:0 auto 6px"></div>Drive</div>
+      <div><div style="width:56px;height:56px;border-radius:18px;background:#E8EAED;margin:0 auto 6px"></div>Messages</div>
+      <div><div style="width:56px;height:56px;border-radius:18px;background:#E8EAED;margin:0 auto 6px"></div>Gmail</div>
+    </div>
+  </section>
+  <p class="note" style="margin:0;border-radius:0;border-width:1px 0 0;background:var(--paper)">Android's share sheet. We register for application/pdf only (SEND and VIEW). Tapping Readlark imports and opens the Reader, ready to play: 3 taps to audio.</p>
+</main>
+</body>
+</html>

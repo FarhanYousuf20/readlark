@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=360">
+<title>U3 step 2, Android file picker</title>
+<link rel="stylesheet" href="../ar.css">
+<script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||'light'</script>
+<style>
+
+a.btn{text-decoration:none}
+.chip{white-space:nowrap}
+a.btn-text{text-decoration:underline}
+a.cardlink{color:inherit;text-decoration:none;display:block}
+a.cardlink.page{color:#1C1A17}
+.offer{margin:8px 12px 0;padding:16px;border-radius:20px;background:var(--paper-raised);box-shadow:0 0 0 1px var(--rule),0 6px 20px rgba(11,33,37,.10)}
+.sysdlg{position:absolute;left:24px;right:24px;top:230px;background:#F1F3F4;color:#1F1F1F;border-radius:28px;padding:24px;font-family:Roboto,system-ui,sans-serif}
+[data-theme="dark"] .sysdlg{background:#2D2F31;color:#E3E3E3}
+.sysdlg a{display:block;text-align:center;padding:12px;border-radius:20px;color:#0B57D0;font-weight:500;text-decoration:none;font-size:15px}
+[data-theme="dark"] .sysdlg a{color:#A8C7FA}
+.sysbadge{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;background:rgba(127,127,127,.18);font-size:12px;font-weight:600;color:var(--ink)}
+.sys{flex:1;display:flex;flex-direction:column;background:#FFFFFF;color:#1F1F1F;font-family:Roboto,system-ui,sans-serif}
+[data-theme="dark"] .sys{background:#1F1F1F;color:#E3E3E3}
+[data-theme="dark"] .sys span[style*="5F6368"]{color:#A8ABAF!important}
+[data-theme="dark"] .sys span[style*="E8EAED"]{background:#2D2F31!important}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="inset-top"></div>
+  <div class="sys">
+    <div style="display:flex;align-items:center;gap:8px;padding:8px 8px 8px 4px">
+      <span class="iconbtn" style="color:inherit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+      <span style="flex:1;font-size:20px">Open from</span>
+      <span class="iconbtn" style="color:inherit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+    </div>
+    <div style="display:flex;gap:8px;padding:4px 16px 12px"><span style="height:32px;padding:0 12px;border-radius:8px;border:1px solid #747775;display:inline-flex;align-items:center;gap:6px;font-size:14px"><svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Downloads</span><span style="height:32px;padding:0 12px;border-radius:8px;border:1px solid #747775;display:inline-flex;align-items:center;font-size:14px">PDFs only</span></div>
+    <div style="font-size:14px;padding:8px 16px;color:var(--ink-muted)">Recent</div>
+    <a href="{{NEXT:03}}" style="display:flex;gap:14px;align-items:center;padding:10px 16px;color:inherit;text-decoration:none"><span style="width:40px;height:40px;border-radius:8px;background:#E8EAED;display:grid;place-items:center;flex:none;color:#B3261E"><svg viewBox="0 0 24 24" style="width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:15px">The Quiet Engine.pdf</span><span style="display:block;font-size:13px;color:#5F6368">4.2 MB · Downloads · Yesterday</span></span></a>
+    <div style="display:flex;gap:14px;align-items:center;padding:10px 16px;color:inherit;text-decoration:none"><span style="width:40px;height:40px;border-radius:8px;background:#E8EAED;display:grid;place-items:center;flex:none;color:#B3261E"><svg viewBox="0 0 24 24" style="width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:15px">Field notes on rivers.pdf</span><span style="display:block;font-size:13px;color:#5F6368">1.1 MB · Downloads · 3 Nov</span></span></div>
+    <div style="display:flex;gap:14px;align-items:center;padding:10px 16px;color:inherit;text-decoration:none"><span style="width:40px;height:40px;border-radius:8px;background:#E8EAED;display:grid;place-items:center;flex:none;color:#B3261E"><svg viewBox="0 0 24 24" style="width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:15px">Quarterly report Q3.pdf</span><span style="display:block;font-size:13px;color:#5F6368">640 kB · Drive · 28 Oct</span></span></div>
+    <div style="display:flex;gap:14px;align-items:center;padding:10px 16px;color:inherit;text-decoration:none"><span style="width:40px;height:40px;border-radius:8px;background:#E8EAED;display:grid;place-items:center;flex:none;color:#B3261E"><svg viewBox="0 0 24 24" style="width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span><span style="flex:1;min-width:0"><span style="display:block;font-size:15px">Scanned contract.pdf</span><span style="display:block;font-size:13px;color:#5F6368">8.9 MB · Downloads · 12 Oct</span></span></div>
+    <div style="flex:1"></div>
+    <div style="margin:0 16px 12px;padding:10px 12px;border-radius:12px;border:1px dashed #747775;font-size:12.5px;line-height:17px">Android's own file picker, drawn simply here. Readlark asks for no storage permission: it only sees the file you pick.</div>
+  </div>
+  <div class="inset-bottom"></div>
+</main>
+</body>
+</html>

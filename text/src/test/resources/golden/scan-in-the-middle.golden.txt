@@ -1,0 +1,6 @@
+# pipelineVersion 3
+# pages 0:OK 1:SCANNED 2:OK
+P 0 37 | The first page has text, and the sentence runs on to
+    @ 0:0-52 « The first page has text, and the sentence runs on to »
+P 1 22 | the third page after the scan.
+    @ 2:0-30 « the third page after the scan. »
