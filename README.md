@@ -6,10 +6,9 @@ Free forever. No ads, no account, no tracking.
 
 **Status:** in final testing, coming soon to Google Play. You can build it from source today (see [Building](#building)).
 
-<p align="center">
-  <a href="docs/images/demo.mp4"><img src="docs/images/demo.gif" width="260" alt="Readlark reading a page aloud, the highlight following the voice"></a><br>
-  <a href="docs/images/demo.mp4"><b>▶ Watch the 40-second demo with sound</b></a> (the natural voice, on a budget phone)
-</p>
+### Demo
+
+The natural voice reading the bundled sample book on a budget phone, offline. Turn the sound on 🔊
 
 https://github.com/user-attachments/assets/f531adbf-62aa-47ef-9dce-b65cfccece19
 
