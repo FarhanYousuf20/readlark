@@ -4,6 +4,27 @@ Readlark is a free, open-source Android app that reads PDFs and pasted text alou
 
 Free forever. No ads, no account, no tracking.
 
+**Status:** in final testing, coming soon to Google Play. You can build it from source today (see [Building](#building)).
+
+<p align="center">
+  <img src="docs/images/library.png" width="200" alt="The library: books with reading progress and a mini player">
+  <img src="docs/images/reader-page.png" width="200" alt="The PDF page with the sentence being read highlighted">
+  <img src="docs/images/reader-text.png" width="200" alt="The clean text view, with the sentence being read highlighted">
+  <img src="docs/images/reader-dark.png" width="200" alt="The reader in dark mode">
+</p>
+
+## How it works
+
+Everything happens on the phone: no server, no account, no cloud voice.
+
+- **Neural voice on the phone.** The natural voice is Kokoro-82M, running on the phone's GPU through Google's MediaPipe. A slower phone waits once, then reads for minutes without a gap, instead of pausing after every sentence.
+- **Playback that never stops by itself.** Media3 ExoPlayer plays a playlist of sentences. Any sentence not ready yet is a placeholder that waits for its audio, so the player never reaches the end before the book does, with the screen off for hours.
+- **The sentence highlighted on the real page.** The text keeps a link from every spoken character back to its place on the PDF page, through clean-up that drops headers, footers and page numbers, joins broken words and reads numbers and abbreviations properly.
+- **Private by design.** The app makes no network request except a voice download you ask for, checked against a pinned SHA-256. Every other connection is refused at start-up, a library's hidden usage upload included.
+- **Tested.** JVM unit tests, screenshot tests in light, dark, narrow and double font size, end-to-end tests on emulators, a text corpus checked byte for byte on the JVM and on Android, reproducible release builds, and checksum-verified dependencies.
+
+Built with Kotlin, Jetpack Compose (Material 3), Hilt, Room, Media3 and MediaPipe. More in [How it is built](#how-it-is-built).
+
 ## What it does
 
 - Reads PDFs and pasted text aloud, offline. Your documents never leave your phone.
