@@ -1,6 +1,6 @@
 # Readlark privacy policy
 
-Effective date: [launch date]. Applies to Readlark for Android from Google Play and GitHub.
+Effective date: 14 December 2026. Applies to Readlark for Android from Google Play and GitHub.
 
 **In short: Readlark does not collect, store on any server, or share any personal data. Everything stays on your phone.**
 
@@ -37,7 +37,7 @@ Android may back up the app's library database and settings to your Google accou
 |---|---|
 | Internet, network state | Download a voice you asked for; respect "Wi-Fi only" |
 | Foreground service (media playback), wake lock | Keep reading aloud with the screen off |
-| Notifications | Show voice download progress on Android 13 and later. The app never asks for it; the playback controls work without it |
+| Foreground service (data sync), Google Play version only | Let Google Play finish downloading a voice you asked for |
 
 Readlark does not ask for access to your files, photos, contacts, location, microphone or camera. You choose each document with Android's file picker.
 
@@ -55,4 +55,6 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-[project email] · Source code and issues: [GitHub URL]
+Questions about this policy: open an issue at [github.com/FarhanYousuf20/readlark](https://github.com/FarhanYousuf20/readlark/issues). To report a security problem privately, use that repository's Security tab ("Report a vulnerability").
+
+Source code: [github.com/FarhanYousuf20/readlark](https://github.com/FarhanYousuf20/readlark)
