@@ -78,7 +78,7 @@ All of these live in Play Console under **Monitor and improve > App content** (o
 | `ACCESS_NETWORK_STATE` | "Download on Wi-Fi only" setting | No | No |
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Keep reading with the screen off | No | Yes, foreground service (below) |
 | `WAKE_LOCK` | Media3 keeps the CPU awake during playback | No | No |
-| `POST_NOTIFICATIONS` | Voice download progress on Android 13+. Never requested in v1 (U3): the playback notification is a media notification and is exempt | No | No |
+| `POST_NOTIFICATIONS` | Not declared (security audit, 13 Dec 2026): never requested in v1 (U3); the playback notification is a media notification and is exempt, and the voice download's progress shows in the app and through the system's DownloadManager | No | No |
 
 No storage, photo, location, contacts, accessibility service, `QUERY_ALL_PACKAGES` or exact-alarm permission. Add `tools:node="remove"` for `com.google.android.gms.permission.AD_ID` in case a library adds it (A6, checked in CI).
 

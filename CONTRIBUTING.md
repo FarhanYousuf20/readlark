@@ -54,6 +54,14 @@ Read these first:
 4. Install the pre-commit hook once (`scripts/install-hooks.sh`). It blocks commits that contain keys, passwords or keystores.
 5. Open a pull request. Say what it changes, why, and how you checked it.
 
+Every library the build downloads is checked against `gradle/verification-metadata.xml`. If you add or update a dependency, record its checksums and include the file in your pull request:
+
+```bash
+./gradlew --write-verification-metadata sha256 --refresh-dependencies testDebugUnitTest lint :app:assembleFossRelease
+```
+
+Check that the new entries come from the official repositories before you commit them.
+
 New files start with an SPDX line: `// SPDX-License-Identifier: GPL-3.0-or-later`, or `Apache-2.0` in the `:tts-*` modules.
 
 ## Screens
