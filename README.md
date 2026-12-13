@@ -7,6 +7,11 @@ Free forever. No ads, no account, no tracking.
 **Status:** in final testing, coming soon to Google Play. You can build it from source today (see [Building](#building)).
 
 <p align="center">
+  <a href="docs/images/demo.mp4"><img src="docs/images/demo.gif" width="260" alt="Readlark reading a page aloud, the highlight following the voice"></a><br>
+  <a href="docs/images/demo.mp4"><b>▶ Watch the 40-second demo with sound</b></a> (the natural voice, on a budget phone)
+</p>
+
+<p align="center">
   <img src="docs/images/library.png" width="200" alt="The library: books with reading progress and a mini player">
   <img src="docs/images/reader-page.png" width="200" alt="The PDF page with the sentence being read highlighted">
   <img src="docs/images/reader-text.png" width="200" alt="The clean text view, with the sentence being read highlighted">
