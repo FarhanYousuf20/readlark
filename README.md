@@ -11,6 +11,8 @@ Free forever. No ads, no account, no tracking.
   <a href="docs/images/demo.mp4"><b>▶ Watch the 40-second demo with sound</b></a> (the natural voice, on a budget phone)
 </p>
 
+https://github.com/user-attachments/assets/f531adbf-62aa-47ef-9dce-b65cfccece19
+
 <p align="center">
   <img src="docs/images/library.png" width="200" alt="The library: books with reading progress and a mini player">
   <img src="docs/images/reader-page.png" width="200" alt="The PDF page with the sentence being read highlighted">
