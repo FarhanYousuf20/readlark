@@ -23,6 +23,7 @@ The MVP is the smallest app that proves the core value (an hour of screen-off li
 | 1.5x render band | Only worth it if E1 shows cheaper fast speech | v1.1 (v1 if E1 says so) |
 | `:synth` process | Crash isolation; CPU fallback on Mali covers v1 | v1.1 (v1 if E2 shows Mali crashes) |
 | Pronunciation fixes | Low frequency | v1.1 |
+| F04 "faster voice" offer (PL6, third long wait in 10 minutes) | With wait-once a slow voice waits about every 5 minutes, so it would show often; revisit with the speed work (owner, 13 Dec 2026) | v1.1 |
 | Faster natural voice (owner, 13 Dec 2026) | Measure first, silently, on the R-budget phone: other `targetBucket` values (16, 32, 128); where each sentence's time goes (phonemes, model, file); Kokoro on the CPU alone and while the GPU copy runs. Then: overlap the non-model work with the next sentence, longer calls for runs of short sentences, and, if the CPU copy sounds the same and is fast enough, two workers at once (GPU and CPU) for R above 1.0 | v1.1 |
 | EPUB | Not proven needed yet | v2, or v1 per survey |
 | Web articles | Different extraction problem | v2 |
