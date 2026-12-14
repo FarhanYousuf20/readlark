@@ -4,7 +4,7 @@ Readlark is a free, open-source Android app that reads PDFs and pasted text alou
 
 Free forever. No ads, no account, no tracking.
 
-**Status:** in final testing, coming soon to Google Play. You can build it from source today (see [Building](#building)).
+**Status:** test release 0.9.0. **[Download the APK](https://github.com/FarhanYousuf20/readlark/releases/latest)** from GitHub Releases; coming soon to Google Play. You can also build it from source (see [Building](#building)).
 
 ### Demo
 
@@ -77,11 +77,17 @@ Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBU
 
 ## Release signing fingerprint
 
-Published here after task P0-04, so anyone can check a download:
+Every Readlark APK on GitHub, and the app on Google Play, is signed with this certificate (`CN=Readlark`). Check a download before installing it:
 
 ```
-SHA-256: (added in P0-04)
+SHA-256: FC:E1:0F:59:A6:74:DE:71:58:77:01:E6:19:E2:C4:F1:DC:02:87:A2:66:49:4B:60:29:F3:0E:4F:02:62:76:19
 ```
+
+```bash
+apksigner verify --print-certs readlark-0.9.0.apk   # "certificate SHA-256 digest" must match, without the colons
+```
+
+Install Readlark only from Google Play or this repository's Releases.
 
 ## Licence
 
